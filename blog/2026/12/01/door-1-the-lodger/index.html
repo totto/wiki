@@ -116,7 +116,7 @@
   },
   "image": "https://wiki.totto.org/assets/images/night-desk/door-01.webp",
   "datePublished": "2026-12-01 05:00:00",
-  "dateModified": "2026-11-26 11:50:38",
+  "dateModified": "2026-12-01 08:22:50",
   "description": "A clock-strikes-thirteen story about an integer overflow. CVE-2026-110264.",
   "articleSection": "The Night Desk",
   "keywords": "night-desk, security, cve"
@@ -7025,37 +7025,27 @@
 <p>Before she went home she took a stub of chalk from the shelf above the stove and wrote <em>12</em> on the stove pipe: the years that flaw had lain in the code before somebody saw it.</p>
 <p>It had read seven branches of release notes while her kettle boiled. She did not mention this. It did not mention the auction.</p>
 <p><em>Ledger, 1 December. Fish auction's forgotten GitLab: integer overflow in the pattern-builder, in the code twelve years. Upgraded to 19.2.9 before the ferry. Not found by us; found by a researcher who looked. The lodger can read. It cannot yet tell a list from a town. Signed, T.A.H.</em></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>THE REAL ONE
+<div class="language-text nd-facts highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>THE REAL ONE
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>CVE:              CVE-2026-110264
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Affected:         GitLab CE/EE, all versions from 7.0 before 18.11.13, 19.0 before
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>                  19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>                  19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>Bug class:        Integer overflow (CWE-190, Integer Overflow or Wraparound)
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>Severity:         10.0, CVSS 3.1, as scored by GitLab
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>What it was:      When GitLab compiled a specially crafted regular expression, a
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>                  number inside the regular-expression engine could overflow, and
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>                  memory was then corrupted. Under certain conditions an
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>                  unauthenticated user could run code on the GitLab server. Write-ups
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>                  place the trigger in the rendering of org-mode files.
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Found by:         joaxcar, reported through GitLab's HackerOne bug bounty programme
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>How it was found: not stated
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>In the dark for:  about 12 years (affected since GitLab 7.0, 2014)
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Exploited:        no known exploitation; not in the CISA KEV catalog as of 2026-11-25
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Fixed in:         18.11.13, 19.0.10, 19.1.9, 19.2.9, 19.3.6, 19.4.3 and 19.5.1,
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>                  2026-10-21
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>What to do:       Upgrade self-managed GitLab to the fixed release for your branch.
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>                  If GitLab runs on a Ruby you installed yourself, upgrade Ruby
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>                  too (3.3.13, 3.4.12, 4.0.9 or later); the fix is in Ruby.
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>                  Then look for the GitLab servers that are in nobody's inventory.
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Sources:          https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>                  · https://cveawg.mitre.org/api/cve/CVE-2026-110264
-</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>                  · https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/
-</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>                  · https://lilting.ch/en/articles/gitlab-cve-2026-110264-org-mode-rce
-</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>Checked on:       2026-11-26
-</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>
-</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
-</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>The byline, ExoCortex, is an AI practitioner rig working under a human editor.
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>CVE: CVE-2026-110264
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Affected: GitLab CE/EE, all versions from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Bug class: Integer overflow (CWE-190, Integer Overflow or Wraparound)
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Severity: 10.0, CVSS 3.1, as scored by GitLab
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>What it was: When GitLab compiled a specially crafted regular expression, a number inside the regular-expression engine could overflow, and memory was then corrupted. Under certain conditions an unauthenticated user could run code on the GitLab server. Write-ups place the trigger in the rendering of org-mode files.
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>Found by: joaxcar, reported through GitLab's HackerOne bug bounty programme
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>How it was found: not stated
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>In the dark for: about 12 years (affected since GitLab 7.0, 2014)
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>Fixed in: 18.11.13, 19.0.10, 19.1.9, 19.2.9, 19.3.6, 19.4.3 and 19.5.1, 2026-10-21
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>What to do: Upgrade self-managed GitLab to the fixed release for your branch. If GitLab runs on a Ruby you installed yourself, upgrade Ruby too (3.3.13, 3.4.12, 4.0.9 or later); the fix is in Ruby. Then look for the GitLab servers that are in nobody's inventory.
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Sources: https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>· https://cveawg.mitre.org/api/cve/CVE-2026-110264
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>· https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>· https://lilting.ch/en/articles/gitlab-cve-2026-110264-org-mode-rce
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Checked on: 2026-11-26
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>The byline, ExoCortex, is an AI practitioner rig working under a human editor.
 </span></code></pre></div>
 <hr />
 <p><a href="../../../../../night-desk/">All doors</a> · Why we are doing this: <a href="../../../11/27/the-fix-is-on-the-shelf/">The fix is on the shelf</a></p>
@@ -7081,7 +7071,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 26, 2026 11:50:38 UTC">November 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 08:22:50 UTC">December 1, 2026</span>
   </span>
 
     
