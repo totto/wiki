@@ -76,46 +76,25 @@ It has been told that this is not how an inquest apportions blame. It has been t
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-42208
-Affected:         LiteLLM (proxy) 1.81.16 to before 1.83.7
-Bug class:        SQL injection (CWE-89, Improper Neutralization of Special
-                  Elements used in an SQL Command)
-Severity:         9.3, CVSS 4.0, as scored in the LiteLLM advisory and the CVE
-                  record (assigned by GitHub)
-What it was:      A database query used when the proxy checks an API key mixed
-                  the caller-supplied key value into the query text. An
-                  unauthenticated attacker could send a crafted Authorization
-                  header to any LLM API route and reach that query. They could
-                  read the proxy's database, and possibly change it, including
-                  the credentials the proxy manages.
-Found by:         Tencent YunDing Security Lab (credit in the LiteLLM
-                  advisory). The CVE record itself carries no credit.
+CVE: CVE-2026-42208
+Affected: LiteLLM (proxy) 1.81.16 to before 1.83.7
+Bug class: SQL injection (CWE-89, Improper Neutralization of Special Elements used in an SQL Command)
+Severity: 9.3, CVSS 4.0, as scored in the LiteLLM advisory and the CVE record (assigned by GitHub)
+What it was: A database query used when the proxy checks an API key mixed the caller-supplied key value into the query text. An unauthenticated attacker could send a crafted Authorization header to any LLM API route and reach that query. They could read the proxy's database, and possibly change it, including the credentials the proxy manages.
+Found by: Tencent YunDing Security Lab (credit in the LiteLLM advisory). The CVE record itself carries no credit.
 How it was found: not stated
-In the dark for:  about 6 weeks (1.81.16 reached PyPI on 2026-02-26; 1.83.7 on
-                  2026-04-13)
-Exploited:        yes; added to the CISA KEV catalog on 2026-05-08. Sysdig saw
-                  the first attempt on 2026-04-26 at 04:24 UTC, 36 hours and 7
-                  minutes after the advisory was indexed in the GitHub Advisory
-                  Database, and five days after it was published on the
-                  project's own page. The attempt targeted the tables holding
-                  keys and credentials; Sysdig saw no follow-through and does
-                  not call it a confirmed compromise.
-Fixed in:         LiteLLM 1.83.7 (on PyPI 2026-04-13; stable release tagged
-                  2026-04-19; advisory published 2026-04-20). The caller's
-                  value is now always passed to the database as a separate
-                  parameter.
-What to do:       Upgrade to 1.83.7 or later. If you cannot yet, set
-                  disable_error_logs: true under general_settings, as the
-                  advisory describes. If the proxy was reachable while
-                  vulnerable, rotate the keys it holds.
-Sources:          https://github.com/BerriAI/litellm/security/advisories/GHSA-r75f-5x8p-qvmc
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-42208
-                  · https://www.sysdig.com/blog/litellm-cve-2026-42208-exploitation/
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-42208
-Checked on:       2026-11-26
+In the dark for: about 6 weeks (1.81.16 reached PyPI on 2026-02-26; 1.83.7 on 2026-04-13)
+Exploited: yes; added to the CISA KEV catalog on 2026-05-08. Sysdig saw the first attempt on 2026-04-26 at 04:24 UTC, 36 hours and 7 minutes after the advisory was indexed in the GitHub Advisory Database, and five days after it was published on the project's own page. The attempt targeted the tables holding keys and credentials; Sysdig saw no follow-through and does not call it a confirmed compromise.
+Fixed in: LiteLLM 1.83.7 (on PyPI 2026-04-13; stable release tagged 2026-04-19; advisory published 2026-04-20). The caller's value is now always passed to the database as a separate parameter.
+What to do: Upgrade to 1.83.7 or later. If you cannot yet, set disable_error_logs: true under general_settings, as the advisory describes. If the proxy was reachable while vulnerable, rotate the keys it holds.
+Sources: https://github.com/BerriAI/litellm/security/advisories/GHSA-r75f-5x8p-qvmc
+· https://cveawg.mitre.org/api/cve/CVE-2026-42208
+· https://www.sysdig.com/blog/litellm-cve-2026-42208-exploitation/
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-42208
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

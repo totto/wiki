@@ -68,46 +68,27 @@ The relay clicked. The manager let out a breath.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-1281
-Affected:         Ivanti Endpoint Manager Mobile (EPMM), on-premises: 12.5.1.0
-                  and earlier, 12.6.1.0 and earlier, 12.7.0.0 and earlier (as
-                  listed by CERT-EU from Ivanti's advisory)
-Bug class:        Code injection (CWE-94, Improper Control of Generation of
-                  Code)
-Severity:         9.8, CVSS 3.1, as scored by Ivanti
-What it was:      "A code injection in Ivanti Endpoint Manager Mobile allowing
-                  attackers to achieve unauthenticated remote code execution"
-                  (CVE record). The affected features are In-House Application
-                  Distribution and Android File Transfer Configuration.
-Found by:         not publicly credited
-How it was found: not stated. Ivanti said at disclosure: "We are aware of a
-                  very limited number of customers whose solution has been
-                  exploited at the time of disclosure."
-In the dark for:  not stated
-Exploited:        yes, before disclosure; added to the CISA KEV catalog on
-                  2026-01-29. Shadowserver's honeypots logged exploitation
-                  attempts on 32 days between 2026-02-01 and 2026-10-04 (via
-                  CIRCL's Vulnerability-Lookup).
-Fixed in:         first by an RPM script (12.x.0.x or 12.x.1.x, by version),
-                  2026-01-29. Ivanti: "If after applying the RPM script to
-                  your appliance, you upgrade to a new version you will need
-                  to reinstall the RPM." The permanent fix was announced for
-                  version 12.8.0.0; Ivanti's release notes record 12.8.0.0 on
-                  2026-03-18. That it contains the fix rests on Ivanti's
-                  January announcement.
-What to do:       Move to 12.8.0.0 or later. Until then, apply Ivanti's RPM
-                  script and reapply it after any upgrade. Check for signs of
-                  compromise as Ivanti's guidance describes.
-Sources:          https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-CVE-2026-1281-CVE-2026-1340
-                  · https://docs.ivanti.com/epmm/release-upgrade-guide/revision-history
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-1281
-                  · https://cert.europa.eu/publications/security-advisories/2026-001/
-                  · https://www.helpnetsecurity.com/2026/01/30/ivanti-epmm-cve-2026-1281-cve-2026-1340/
-                  · https://vulnerability.circl.lu/vuln/CVE-2026-1281
-Checked on:       2026-11-26
+CVE: CVE-2026-1281
+Affected: Ivanti Endpoint Manager Mobile (EPMM), on-premises: 12.5.1.0 and earlier, 12.6.1.0 and earlier, 12.7.0.0 and earlier (as listed by CERT-EU from Ivanti's advisory)
+Bug class: Code injection (CWE-94, Improper Control of Generation of Code)
+Severity: 9.8, CVSS 3.1, as scored by Ivanti
+What it was: "A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution" (CVE record). The affected features are In-House Application Distribution and Android File Transfer Configuration.
+Found by: not publicly credited
+How it was found: not stated. Ivanti said at disclosure: "We are aware of a very limited number of customers whose solution has been exploited at the time of disclosure."
+In the dark for: not stated
+Exploited: yes, before disclosure; added to the CISA KEV catalog on 2026-01-29. Shadowserver's honeypots logged exploitation attempts on 32 days between 2026-02-01 and 2026-10-04 (via CIRCL's Vulnerability-Lookup).
+Fixed in: first by an RPM script (12.x.0.x or 12.x.1.x, by version), 2026-01-29. Ivanti: "If after applying the RPM script to your appliance, you upgrade to a new version you will need to reinstall the RPM." The permanent fix was announced for version 12.8.0.0; Ivanti's release notes record 12.8.0.0 on 2026-03-18. That it contains the fix rests on Ivanti's January announcement.
+What to do: Move to 12.8.0.0 or later. Until then, apply Ivanti's RPM script and reapply it after any upgrade. Check for signs of compromise as Ivanti's guidance describes.
+Sources: https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-CVE-2026-1281-CVE-2026-1340
+· https://docs.ivanti.com/epmm/release-upgrade-guide/revision-history
+· https://cveawg.mitre.org/api/cve/CVE-2026-1281
+· https://cert.europa.eu/publications/security-advisories/2026-001/
+· https://www.helpnetsecurity.com/2026/01/30/ivanti-epmm-cve-2026-1281-cve-2026-1340/
+· https://vulnerability.circl.lu/vuln/CVE-2026-1281
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

@@ -93,50 +93,27 @@ She considered that for a while, and decided to leave the card as it was.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-20127
-Affected:         Cisco Catalyst SD-WAN Controller (formerly vSmart), Manager
-                  (formerly vManage) and Validator (formerly vBond),
-                  "regardless of device configuration", before the fixed
-                  releases below
-Bug class:        Authentication bypass (CWE-287, Improper Authentication)
-Severity:         10.0, CVSS 3.1, as scored by Cisco
-What it was:      The peering authentication between SD-WAN control components
-                  did not work properly. An unauthenticated remote attacker
-                  could send crafted requests and log in to a controller as an
-                  internal, high-privileged, non-root account, and from there change the
-                  configuration of the whole SD-WAN network.
-Found by:         Cisco thanks the "Australian Signals Directorate's
-                  Australian Cyber Security Centre for reporting this
-                  vulnerability."
-How it was found: in the wild; Cisco Talos says the flaw was discovered being
-                  exploited
-In the dark for:  not stated. Talos found related malicious activity going
-                  back "at least three years (2023)".
-Exploited:        yes. Cisco: "aware of limited exploitation of this
-                  vulnerability"; added to the CISA KEV catalog on 2026-02-25.
-                  CISA added CVE-2022-20775, a 2022 privilege-escalation flaw
-                  in the same software, the same day. Talos, citing
-                  intelligence partners, reports that the actor likely
-                  downgraded the software, reportedly used the 2022 flaw to
-                  become root, and restored the original version.
-Fixed in:         advisory of 2026-02-25. First fixed releases: 20.9.8.2;
-                  20.12.5.3 or 20.12.6.1; 20.15.4.2; 20.18.2.1. Releases
-                  earlier than 20.9 must migrate to a fixed release. Cisco
-                  lists no workaround.
-What to do:       Upgrade to a fixed release. Review control-connection
-                  peering events for peers you do not recognise, as Cisco's
-                  advisory describes. Then look for older advisories on the
-                  same equipment that were never acted on.
-Sources:          https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-20127
-                  · https://blog.talosintelligence.com/uat-8616-sd-wan/
-                  · https://cveawg.mitre.org/api/cve/CVE-2022-20775
-                  · https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20127
-Checked on:       2026-11-26
+CVE: CVE-2026-20127
+Affected: Cisco Catalyst SD-WAN Controller (formerly vSmart), Manager (formerly vManage) and Validator (formerly vBond), "regardless of device configuration", before the fixed releases below
+Bug class: Authentication bypass (CWE-287, Improper Authentication)
+Severity: 10.0, CVSS 3.1, as scored by Cisco
+What it was: The peering authentication between SD-WAN control components did not work properly. An unauthenticated remote attacker could send crafted requests and log in to a controller as an internal, high-privileged, non-root account, and from there change the configuration of the whole SD-WAN network.
+Found by: Cisco thanks the "Australian Signals Directorate's Australian Cyber Security Centre for reporting this vulnerability."
+How it was found: in the wild; Cisco Talos says the flaw was discovered being exploited
+In the dark for: not stated. Talos found related malicious activity going back "at least three years (2023)".
+Exploited: yes. Cisco: "aware of limited exploitation of this vulnerability"; added to the CISA KEV catalog on 2026-02-25. CISA added CVE-2022-20775, a 2022 privilege-escalation flaw in the same software, the same day. Talos, citing intelligence partners, reports that the actor likely downgraded the software, reportedly used the 2022 flaw to become root, and restored the original version.
+Fixed in: advisory of 2026-02-25. First fixed releases: 20.9.8.2; 20.12.5.3 or 20.12.6.1; 20.15.4.2; 20.18.2.1. Releases earlier than 20.9 must migrate to a fixed release. Cisco lists no workaround.
+What to do: Upgrade to a fixed release. Review control-connection peering events for peers you do not recognise, as Cisco's advisory describes. Then look for older advisories on the same equipment that were never acted on.
+Sources: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk
+· https://cveawg.mitre.org/api/cve/CVE-2026-20127
+· https://blog.talosintelligence.com/uat-8616-sd-wan/
+· https://cveawg.mitre.org/api/cve/CVE-2022-20775
+· https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20127
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

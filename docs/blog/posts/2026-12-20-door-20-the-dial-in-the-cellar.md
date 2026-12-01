@@ -72,45 +72,25 @@ Nothing happened at all.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-5747
-Affected:         Firecracker 1.13.0 to 1.14.3, and 1.15.0, on x86_64 and
-                  aarch64. Only with the PCI transport, which is opt-in (the
-                  --enable-pci flag); the default MMIO transport is not
-                  affected.
-Bug class:        Out-of-bounds write (CWE-787, Out-of-bounds Write; also
-                  CWE-369, Divide by Zero)
-Severity:         8.7, CVSS 4.0 (7.5, CVSS 3.1), as scored by AWS
-What it was:      After a virtual device was activated, a guest user with root
-                  privileges could still change its queue configuration,
-                  bypassing the bounds check made at set-up. That could crash
-                  the Firecracker process or write out of bounds. On a
-                  standard Linux guest the access stays within guest memory;
-                  reaching host memory "requires additional preconditions,
-                  such as the use of a custom guest kernel or specific
-                  snapshot configurations".
-Found by:         sources differ in wording. CVE record: "Anthropic". AWS:
-                  "We thank Anthropic for reporting this concern to the AWS
-                  Vulnerability Disclosure Program." The Firecracker advisory
-                  credits Xinyang Ge and Claude.
+CVE: CVE-2026-5747
+Affected: Firecracker 1.13.0 to 1.14.3, and 1.15.0, on x86_64 and aarch64. Only with the PCI transport, which is opt-in (the --enable-pci flag); the default MMIO transport is not affected.
+Bug class: Out-of-bounds write (CWE-787, Out-of-bounds Write; also CWE-369, Divide by Zero)
+Severity: 8.7, CVSS 4.0 (7.5, CVSS 3.1), as scored by AWS
+What it was: After a virtual device was activated, a guest user with root privileges could still change its queue configuration, bypassing the bounds check made at set-up. That could crash the Firecracker process or write out of bounds. On a standard Linux guest the access stays within guest memory; reaching host memory "requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations".
+Found by: sources differ in wording. CVE record: "Anthropic". AWS: "We thank Anthropic for reporting this concern to the AWS Vulnerability Disclosure Program." The Firecracker advisory credits Xinyang Ge and Claude.
 How it was found: not stated beyond the credits
-In the dark for:  about 7 months (Firecracker 1.13.0 was released 2025-08-28;
-                  fixed 2026-04-07)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         Firecracker 1.14.4 and 1.15.1, released 2026-04-07. The
-                  advisory does not describe the code change. AWS: "No AWS
-                  service is affected."
-What to do:       Upgrade to 1.14.4, 1.15.1 or later, and patch any fork.
-                  Until then, removing --enable-pci returns to the unaffected
-                  default transport, at some cost in speed.
-Sources:          https://aws.amazon.com/security/security-bulletins/2026-015-aws/
-                  · https://github.com/firecracker-microvm/firecracker/security/advisories/GHSA-776c-mpj7-jm3r
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-5747
-                  · https://github.com/firecracker-microvm/firecracker/releases/tag/v1.14.4
-Checked on:       2026-11-26
+In the dark for: about 7 months (Firecracker 1.13.0 was released 2025-08-28; fixed 2026-04-07)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: Firecracker 1.14.4 and 1.15.1, released 2026-04-07. The advisory does not describe the code change. AWS: "No AWS service is affected."
+What to do: Upgrade to 1.14.4, 1.15.1 or later, and patch any fork. Until then, removing --enable-pci returns to the unaffected default transport, at some cost in speed.
+Sources: https://aws.amazon.com/security/security-bulletins/2026-015-aws/
+· https://github.com/firecracker-microvm/firecracker/security/advisories/GHSA-776c-mpj7-jm3r
+· https://cveawg.mitre.org/api/cve/CVE-2026-5747
+· https://github.com/firecracker-microvm/firecracker/releases/tag/v1.14.4
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

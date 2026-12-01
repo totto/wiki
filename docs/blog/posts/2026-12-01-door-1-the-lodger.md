@@ -66,35 +66,25 @@ It had read seven branches of release notes while her kettle boiled. She did not
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-110264
-Affected:         GitLab CE/EE, all versions from 7.0 before 18.11.13, 19.0 before
-                  19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before
-                  19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1
-Bug class:        Integer overflow (CWE-190, Integer Overflow or Wraparound)
-Severity:         10.0, CVSS 3.1, as scored by GitLab
-What it was:      When GitLab compiled a specially crafted regular expression, a
-                  number inside the regular-expression engine could overflow, and
-                  memory was then corrupted. Under certain conditions an
-                  unauthenticated user could run code on the GitLab server. Write-ups
-                  place the trigger in the rendering of org-mode files.
-Found by:         joaxcar, reported through GitLab's HackerOne bug bounty programme
+CVE: CVE-2026-110264
+Affected: GitLab CE/EE, all versions from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1
+Bug class: Integer overflow (CWE-190, Integer Overflow or Wraparound)
+Severity: 10.0, CVSS 3.1, as scored by GitLab
+What it was: When GitLab compiled a specially crafted regular expression, a number inside the regular-expression engine could overflow, and memory was then corrupted. Under certain conditions an unauthenticated user could run code on the GitLab server. Write-ups place the trigger in the rendering of org-mode files.
+Found by: joaxcar, reported through GitLab's HackerOne bug bounty programme
 How it was found: not stated
-In the dark for:  about 12 years (affected since GitLab 7.0, 2014)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of 2026-11-25
-Fixed in:         18.11.13, 19.0.10, 19.1.9, 19.2.9, 19.3.6, 19.4.3 and 19.5.1,
-                  2026-10-21
-What to do:       Upgrade self-managed GitLab to the fixed release for your branch.
-                  If GitLab runs on a Ruby you installed yourself, upgrade Ruby
-                  too (3.3.13, 3.4.12, 4.0.9 or later); the fix is in Ruby.
-                  Then look for the GitLab servers that are in nobody's inventory.
-Sources:          https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-110264
-                  · https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/
-                  · https://lilting.ch/en/articles/gitlab-cve-2026-110264-org-mode-rce
-Checked on:       2026-11-26
+In the dark for: about 12 years (affected since GitLab 7.0, 2014)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: 18.11.13, 19.0.10, 19.1.9, 19.2.9, 19.3.6, 19.4.3 and 19.5.1, 2026-10-21
+What to do: Upgrade self-managed GitLab to the fixed release for your branch. If GitLab runs on a Ruby you installed yourself, upgrade Ruby too (3.3.13, 3.4.12, 4.0.9 or later); the fix is in Ruby. Then look for the GitLab servers that are in nobody's inventory.
+Sources: https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/
+· https://cveawg.mitre.org/api/cve/CVE-2026-110264
+· https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/
+· https://lilting.ch/en/articles/gitlab-cve-2026-110264-org-mode-rce
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

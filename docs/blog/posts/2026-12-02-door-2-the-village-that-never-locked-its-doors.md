@@ -66,40 +66,27 @@ He still did not lock the office. But he noticed, now, that he didn't.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-24061
-Affected:         telnetd in GNU Inetutils, versions 1.9.3 to 2.7
-Bug class:        Argument injection leading to authentication bypass (CWE-88,
-                  Improper Neutralization of Argument Delimiters in a Command)
-Severity:         9.8, CVSS 3.1, as given in the CVE record (assigned by MITRE)
-What it was:      telnetd passed the user name offered by the client on to the
-                  system's login program without checking it. A value shaped like
-                  a command-line option was read by login as a statement that the
-                  user was already authenticated. A remote caller could become
-                  root without a password.
-Found by:         Kyu Neushwaistein (Carlos Cortes Alvarez). The CVE record
-                  itself carries no credit.
+CVE: CVE-2026-24061
+Affected: telnetd in GNU Inetutils, versions 1.9.3 to 2.7
+Bug class: Argument injection leading to authentication bypass (CWE-88, Improper Neutralization of Argument Delimiters in a Command)
+Severity: 9.8, CVSS 3.1, as given in the CVE record (assigned by MITRE)
+What it was: telnetd passed the user name offered by the client on to the system's login program without checking it. A value shaped like a command-line option was read by login as a statement that the user was already authenticated. A remote caller could become root without a password.
+Found by: Kyu Neushwaistein (Carlos Cortes Alvarez). The CVE record itself carries no credit.
 How it was found: not stated
-In the dark for:  about 11 years (introduced March 2015, shipped in 1.9.3 in
-                  May 2015; patched 2026-01-20)
-Exploited:        yes; added to the CISA KEV catalog on 2026-01-26. Probing began
-                  within a day of the fix. About 800,000 telnet services of all
-                  kinds were still reachable on 2026-01-26 (Shadowserver, via
-                  press); that figure counts telnet, not this flaw.
-Fixed in:         patches published 2026-01-20; GNU Inetutils 2.8, released
-                  2026-04-29 (per the project's NEWS file)
-What to do:       Switch telnetd off and use SSH. If it must stay, install a
-                  fixed Inetutils or your distribution's patched package, and
-                  keep port 23 off the internet.
-Sources:          https://www.openwall.com/lists/oss-security/2026/01/20/2
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-24061
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-24061
-                  · https://codeberg.org/inetutils/inetutils/raw/branch/master/NEWS.md
-                  · https://www.theregister.com/2026/01/22/root_telnet_bug/
-                  · https://www.bleepingcomputer.com/news/security/nearly-800-000-telnet-servers-exposed-to-remote-attacks
-Checked on:       2026-11-26
+In the dark for: about 11 years (introduced March 2015, shipped in 1.9.3 in May 2015; patched 2026-01-20)
+Exploited: yes; added to the CISA KEV catalog on 2026-01-26. Probing began within a day of the fix. About 800,000 telnet services of all kinds were still reachable on 2026-01-26 (Shadowserver, via press); that figure counts telnet, not this flaw.
+Fixed in: patches published 2026-01-20; GNU Inetutils 2.8, released 2026-04-29 (per the project's NEWS file)
+What to do: Switch telnetd off and use SSH. If it must stay, install a fixed Inetutils or your distribution's patched package, and keep port 23 off the internet.
+Sources: https://www.openwall.com/lists/oss-security/2026/01/20/2
+· https://cveawg.mitre.org/api/cve/CVE-2026-24061
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-24061
+· https://codeberg.org/inetutils/inetutils/raw/branch/master/NEWS.md
+· https://www.theregister.com/2026/01/22/root_telnet_bug/
+· https://www.bleepingcomputer.com/news/security/nearly-800-000-telnet-servers-exposed-to-remote-attacks
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

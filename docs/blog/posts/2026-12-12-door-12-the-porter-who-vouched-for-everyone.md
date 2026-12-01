@@ -74,55 +74,25 @@ Pernille wrote something down. Hull could not see what.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-24858
-Affected:         only with FortiCloud SSO enabled: FortiOS 7.0.0 to 7.0.18,
-                  7.2.0 to 7.2.12, 7.4.0 to 7.4.10, 7.6.0 to 7.6.5;
-                  FortiManager and FortiAnalyzer 7.0.0 to 7.0.15, 7.2.0 to
-                  7.2.11, 7.4.0 to 7.4.9, 7.6.0 to 7.6.5; FortiProxy 7.0.0 to
-                  7.0.22, 7.2.0 to 7.2.15, 7.4.0 to 7.4.12, 7.6.0 to 7.6.4;
-                  FortiWeb 7.4.0 to 7.4.11, 7.6.0 to 7.6.6, 8.0.0 to 8.0.3;
-                  FortiNAC-F 7.6.3 to 7.6.5; FortiSwitchManager 7.0.0 to 7.0.7
-                  and 7.2.0 to 7.2.8
-Bug class:        Authentication bypass (CWE-288, Authentication Bypass Using
-                  an Alternate Path or Channel)
-Severity:         9.4, CVSS 3.1, as scored by Fortinet
-What it was:      An attacker with their own FortiCloud account and a
-                  registered device could log into devices registered to other
-                  accounts, if FortiCloud SSO was enabled on those devices.
-                  FortiCloud SSO is off by factory default but can become
-                  enabled when an administrator registers the device from its
-                  own interface.
-Found by:         not publicly credited. Fortinet: "This vulnerability was
-                  found being exploited in the wild by two malicious
-                  FortiCloud accounts".
-How it was found: through exploitation: customers reported unexpected logins
-                  and Fortinet's product security team identified the flaw
-                  (Fortinet's own account)
-In the dark for:  not stated
-Exploited:        yes, before the advisory; added to the CISA KEV catalog on
-                  2026-01-27. Fortinet says the attackers often created a
-                  local administrator account.
-Fixed in:         on Fortinet's side first: the two accounts were locked out
-                  on 2026-01-22 (Fortinet's blog gives 23 January); FortiCloud
-                  SSO was switched off for everyone
-                  on 2026-01-26 and back on, refusing vulnerable versions, on
-                  2026-01-27. Fixed releases: FortiOS 7.0.19, 7.2.13, 7.4.11,
-                  7.6.6; FortiManager and FortiAnalyzer 7.0.16, 7.2.12, 7.4.10,
-                  7.6.6; FortiProxy 7.0.23, 7.2.16, 7.4.13, 7.6.5; FortiWeb
-                  7.4.12, 7.6.7, 8.0.4; FortiNAC-F 7.6.6; FortiSwitchManager
-                  7.0.8, 7.2.9 (FortiOS 7.4.11 is dated 2026-01-27; the last
-                  releases were added to the advisory on 2026-01-30).
-What to do:       Upgrade to a fixed release. Review the administrator
-                  accounts on each device for any you do not recognise, and
-                  follow Fortinet's guidance on signs of compromise.
-Sources:          https://fortiguard.fortinet.com/psirt/FG-IR-26-060
-                  · https://www.fortinet.com/blog/psirt-blogs/analysis-of-sso-abuse-on-fortios
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-24858
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-24858
-Checked on:       2026-11-26
+CVE: CVE-2026-24858
+Affected: only with FortiCloud SSO enabled: FortiOS 7.0.0 to 7.0.18, 7.2.0 to 7.2.12, 7.4.0 to 7.4.10, 7.6.0 to 7.6.5; FortiManager and FortiAnalyzer 7.0.0 to 7.0.15, 7.2.0 to 7.2.11, 7.4.0 to 7.4.9, 7.6.0 to 7.6.5; FortiProxy 7.0.0 to 7.0.22, 7.2.0 to 7.2.15, 7.4.0 to 7.4.12, 7.6.0 to 7.6.4; FortiWeb 7.4.0 to 7.4.11, 7.6.0 to 7.6.6, 8.0.0 to 8.0.3; FortiNAC-F 7.6.3 to 7.6.5; FortiSwitchManager 7.0.0 to 7.0.7 and 7.2.0 to 7.2.8
+Bug class: Authentication bypass (CWE-288, Authentication Bypass Using an Alternate Path or Channel)
+Severity: 9.4, CVSS 3.1, as scored by Fortinet
+What it was: An attacker with their own FortiCloud account and a registered device could log into devices registered to other accounts, if FortiCloud SSO was enabled on those devices. FortiCloud SSO is off by factory default but can become enabled when an administrator registers the device from its own interface.
+Found by: not publicly credited. Fortinet: "This vulnerability was found being exploited in the wild by two malicious FortiCloud accounts".
+How it was found: through exploitation: customers reported unexpected logins and Fortinet's product security team identified the flaw (Fortinet's own account)
+In the dark for: not stated
+Exploited: yes, before the advisory; added to the CISA KEV catalog on 2026-01-27. Fortinet says the attackers often created a local administrator account.
+Fixed in: on Fortinet's side first: the two accounts were locked out on 2026-01-22 (Fortinet's blog gives 23 January); FortiCloud SSO was switched off for everyone on 2026-01-26 and back on, refusing vulnerable versions, on 2026-01-27. Fixed releases: FortiOS 7.0.19, 7.2.13, 7.4.11, 7.6.6; FortiManager and FortiAnalyzer 7.0.16, 7.2.12, 7.4.10, 7.6.6; FortiProxy 7.0.23, 7.2.16, 7.4.13, 7.6.5; FortiWeb 7.4.12, 7.6.7, 8.0.4; FortiNAC-F 7.6.6; FortiSwitchManager 7.0.8, 7.2.9 (FortiOS 7.4.11 is dated 2026-01-27; the last releases were added to the advisory on 2026-01-30).
+What to do: Upgrade to a fixed release. Review the administrator accounts on each device for any you do not recognise, and follow Fortinet's guidance on signs of compromise.
+Sources: https://fortiguard.fortinet.com/psirt/FG-IR-26-060
+· https://www.fortinet.com/blog/psirt-blogs/analysis-of-sso-abuse-on-fortios
+· https://cveawg.mitre.org/api/cve/CVE-2026-24858
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-24858
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

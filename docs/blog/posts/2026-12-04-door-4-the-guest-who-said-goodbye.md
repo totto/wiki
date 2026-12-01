@@ -56,35 +56,25 @@ I am let to someone else tonight. They keep a recipe in me. Nobody writes on the
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-45185
-Affected:         Exim 4.97 to 4.99.2, only in builds that use GnuTLS
-Bug class:        Use-after-free (CWE-416, Use After Free)
-Severity:         9.8, CVSS 3.1, as given in the CVE record (assigned by MITRE)
-What it was:      During a chunked (BDAT) message transfer, a client could close
-                  TLS in the middle of the body and then send one more byte in
-                  cleartext on the same connection. Exim wrote it into a buffer
-                  already freed when TLS was torn down, corrupting the heap. An
-                  unauthenticated network attacker could run code.
-Found by:         Federico Kirschbaum (XBOW), credited in the Exim advisory
-How it was found: not stated. The Exim advisory gives no method; XBOW's own
-                  write-up says XBOW discovered it but not how.
-In the dark for:  about 2 years 6 months (affected since Exim 4.97, released
-                  2023-11-04; fixed 2026-05-12)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25. The finders published no exploit; code on GitHub
-                  claiming to be a proof of concept is unconfirmed.
-Fixed in:         Exim 4.99.3, 2026-05-12, eleven days after the report of
-                  2026-05-01
-What to do:       Upgrade to 4.99.3 or later. There is no workaround. Check
-                  which TLS library your Exim was built with.
-Sources:          https://exim.org/static/doc/security/CVE-2026-45185/EXIM-Security-2026-05-01.1.txt
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-45185
-                  · https://www.openwall.com/lists/oss-security/2026/05/12/4
-                  · https://xbow.com/blog/dead-letter-cve-2026-45185-xbow-found-rce-exim
-Checked on:       2026-11-26
+CVE: CVE-2026-45185
+Affected: Exim 4.97 to 4.99.2, only in builds that use GnuTLS
+Bug class: Use-after-free (CWE-416, Use After Free)
+Severity: 9.8, CVSS 3.1, as given in the CVE record (assigned by MITRE)
+What it was: During a chunked (BDAT) message transfer, a client could close TLS in the middle of the body and then send one more byte in cleartext on the same connection. Exim wrote it into a buffer already freed when TLS was torn down, corrupting the heap. An unauthenticated network attacker could run code.
+Found by: Federico Kirschbaum (XBOW), credited in the Exim advisory
+How it was found: not stated. The Exim advisory gives no method; XBOW's own write-up says XBOW discovered it but not how.
+In the dark for: about 2 years 6 months (affected since Exim 4.97, released 2023-11-04; fixed 2026-05-12)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25. The finders published no exploit; code on GitHub claiming to be a proof of concept is unconfirmed.
+Fixed in: Exim 4.99.3, 2026-05-12, eleven days after the report of 2026-05-01
+What to do: Upgrade to 4.99.3 or later. There is no workaround. Check which TLS library your Exim was built with.
+Sources: https://exim.org/static/doc/security/CVE-2026-45185/EXIM-Security-2026-05-01.1.txt
+· https://cveawg.mitre.org/api/cve/CVE-2026-45185
+· https://www.openwall.com/lists/oss-security/2026/05/12/4
+· https://xbow.com/blog/dead-letter-cve-2026-45185-xbow-found-rce-exim
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

@@ -58,42 +58,25 @@ I would have settled for January.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-20963
-Affected:         Microsoft SharePoint Enterprise Server 2016 before
-                  16.0.5535.1001; SharePoint Server 2019 before
-                  16.0.10417.20083; SharePoint Server Subscription Edition
-                  before 16.0.19127.20442
-Bug class:        Deserialisation of untrusted data (CWE-502, Deserialization
-                  of Untrusted Data)
-Severity:         9.8, CVSS 3.1, as scored by Microsoft (Microsoft's own
-                  severity rating is "Important"; it revised the score on
-                  2026-03-17)
-What it was:      SharePoint rebuilt objects from data supplied by a caller
-                  without sufficient checks. In Microsoft's words:
-                  "Deserialization of untrusted data in Microsoft Office
-                  SharePoint allows an unauthorized attacker to execute code
-                  over a network."
-Found by:         not credited by name. Microsoft acknowledges two finders,
-                  one "Anonymous" and one listed only by an identifier.
+CVE: CVE-2026-20963
+Affected: Microsoft SharePoint Enterprise Server 2016 before 16.0.5535.1001; SharePoint Server 2019 before 16.0.10417.20083; SharePoint Server Subscription Edition before 16.0.19127.20442
+Bug class: Deserialisation of untrusted data (CWE-502, Deserialization of Untrusted Data)
+Severity: 9.8, CVSS 3.1, as scored by Microsoft (Microsoft's own severity rating is "Important"; it revised the score on 2026-03-17)
+What it was: SharePoint rebuilt objects from data supplied by a caller without sufficient checks. In Microsoft's words: "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network."
+Found by: not credited by name. Microsoft acknowledges two finders, one "Anonymous" and one listed only by an identifier.
 How it was found: not stated
-In the dark for:  not stated
-Exploited:        yes, according to CISA, which added it to the KEV catalog on
-                  2026-03-18, 64 days after the update, with a due date of
-                  2026-03-21. Microsoft's own advisory, as read on 2026-11-26,
-                  still shows "Exploited: No" and "Exploitation Less Likely".
-Fixed in:         the security updates of 2026-01-13: KB5002828 (2016),
-                  KB5002825 (2019) and KB5002822 (Subscription Edition)
-What to do:       Install the January 2026 SharePoint security update, or a
-                  later one. Then look for other updates that
-                  were approved and never installed.
-Sources:          https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20963
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-20963
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20963
-                  · https://www.theregister.com/2026/03/19/unknown_attackers_exploit_yet_another/
-Checked on:       2026-11-26
+In the dark for: not stated
+Exploited: yes, according to CISA, which added it to the KEV catalog on 2026-03-18, 64 days after the update, with a due date of 2026-03-21. Microsoft's own advisory, as read on 2026-11-26, still shows "Exploited: No" and "Exploitation Less Likely".
+Fixed in: the security updates of 2026-01-13: KB5002828 (2016), KB5002825 (2019) and KB5002822 (Subscription Edition)
+What to do: Install the January 2026 SharePoint security update, or a later one. Then look for other updates that were approved and never installed.
+Sources: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20963
+· https://cveawg.mitre.org/api/cve/CVE-2026-20963
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20963
+· https://www.theregister.com/2026/03/19/unknown_attackers_exploit_yet_another/
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

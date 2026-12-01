@@ -66,45 +66,26 @@ In the tale the woodcutter comes with an axe. Mine came with a newer version of 
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-21858
-Affected:         n8n 1.65.0 to before 1.121.0
-Bug class:        Improper input validation (CWE-20, Improper Input
-                  Validation); the finder describes it as a content-type
-                  confusion
-Severity:         10.0, CVSS 3.1, as scored in the n8n advisory and the CVE
-                  record (assigned by GitHub)
-What it was:      A file-handling routine behind n8n's form webhooks ran
-                  without checking that the request really was a file upload.
-                  A request declared as another content type could supply its
-                  own file details. Through certain form-based workflows an
-                  unauthenticated attacker could read files on the server,
-                  which may enable further compromise.
-Found by:         Dor Attias, Cyera Research Labs (credited as "dorattias" in
-                  the n8n advisory)
+CVE: CVE-2026-21858
+Affected: n8n 1.65.0 to before 1.121.0
+Bug class: Improper input validation (CWE-20, Improper Input Validation); the finder describes it as a content-type confusion
+Severity: 10.0, CVSS 3.1, as scored in the n8n advisory and the CVE record (assigned by GitHub)
+What it was: A file-handling routine behind n8n's form webhooks ran without checking that the request really was a file upload. A request declared as another content type could supply its own file details. Through certain form-based workflows an unauthenticated attacker could read files on the server, which may enable further compromise.
+Found by: Dor Attias, Cyera Research Labs (credited as "dorattias" in the n8n advisory)
 How it was found: not stated
-In the dark for:  about 13 months (n8n 1.65.0 was released 2024-10-24; fixed
-                  2025-11-18)
-Exploited:        attempts, yes: Shadowserver's honeypots have logged
-                  exploitation attempts since February 2026 (listed as
-                  "exploited" sightings in CIRCL's Vulnerability-Lookup). No
-                  confirmed compromise has been published; not in the CISA KEV
-                  catalog as of 2026-11-25. Shadowserver counted 105,753
-                  vulnerable instances on 2026-01-09 and, via Heise, 24,607 in
-                  early February.
-Fixed in:         n8n 1.121.0, released 2025-11-18, nine days after the report
-                  of 2025-11-09. The advisory was published on 2026-01-07 and
-                  does not describe the code change.
-What to do:       Upgrade to 1.121.0 or later. Until then, restrict or disable
-                  publicly reachable webhook and form endpoints.
-Sources:          https://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-21858
-                  · https://www.cyera.com/research-labs/ni8mare-unauthenticated-remote-code-execution-in-n8n-cve-2026-21858
-                  · https://heise.de/-11208196
-                  · https://vulnerability.circl.lu/vuln/CVE-2026-21858
-Checked on:       2026-11-26
+In the dark for: about 13 months (n8n 1.65.0 was released 2024-10-24; fixed 2025-11-18)
+Exploited: attempts, yes: Shadowserver's honeypots have logged exploitation attempts since February 2026 (listed as "exploited" sightings in CIRCL's Vulnerability-Lookup). No confirmed compromise has been published; not in the CISA KEV catalog as of 2026-11-25. Shadowserver counted 105,753 vulnerable instances on 2026-01-09 and, via Heise, 24,607 in early February.
+Fixed in: n8n 1.121.0, released 2025-11-18, nine days after the report of 2025-11-09. The advisory was published on 2026-01-07 and does not describe the code change.
+What to do: Upgrade to 1.121.0 or later. Until then, restrict or disable publicly reachable webhook and form endpoints.
+Sources: https://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg
+· https://cveawg.mitre.org/api/cve/CVE-2026-21858
+· https://www.cyera.com/research-labs/ni8mare-unauthenticated-remote-code-execution-in-n8n-cve-2026-21858
+· https://heise.de/-11208196
+· https://vulnerability.circl.lu/vuln/CVE-2026-21858
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

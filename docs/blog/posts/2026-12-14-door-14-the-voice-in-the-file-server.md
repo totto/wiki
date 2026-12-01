@@ -90,50 +90,25 @@ The cursor sat still for longer than a machine needs.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-4747
-Affected:         FreeBSD 15.0-RELEASE before p5, 14.4-RELEASE before p1,
-                  14.3-RELEASE before p10 and 13.5-RELEASE before p11 (the
-                  advisory says all supported versions). Only kernels with the
-                  kgssapi.ko module loaded, and userspace RPC servers using
-                  librpcgss_sec.
-Bug class:        Stack-based buffer overflow (CWE-121, Stack-based Buffer
-                  Overflow)
-Severity:         FreeBSD gives no score; CISA's enrichment of the record
-                  scores it 8.8, CVSS 3.1
-What it was:      A routine that validates each RPCSEC_GSS packet copied part
-                  of the packet into a stack buffer without making sure the
-                  buffer was large enough. A malicious client could overflow
-                  it, and code execution in the kernel was possible through
-                  the NFS server. The advisory says triggering the overflow
-                  "does not require the client to authenticate itself first";
-                  its impact section speaks of "an authenticated user that is
-                  able to send packets to the kernel's NFS server".
-                  Anthropic's account says an attacker can start "from an
-                  unauthenticated user anywhere on the internet".
-Found by:         "Nicholas Carlini using Claude, Anthropic" (credit in the
-                  FreeBSD advisory and the CVE record)
-How it was found: with an AI model. Anthropic's own account says that after
-                  the initial request no human was involved in the discovery
-                  or in building the exploit.
-In the dark for:  about 17 years, according to Anthropic; the advisory gives
-                  no date
-Exploited:        no confirmed attacks; not in the CISA KEV catalog as of
-                  2026-11-25. Working exploit code is public (published by
-                  Calif and linked from the CVE record).
-Fixed in:         2026-03-26: 15.0-RELEASE-p5, 14.4-RELEASE-p1,
-                  14.3-RELEASE-p10, 13.5-RELEASE-p11 and the stable branches.
-                  The advisory lists no workaround.
-What to do:       Update to a corrected release and reboot, as the advisory
-                  instructs. Kernels without kgssapi.ko loaded are not
-                  vulnerable.
-Sources:          https://www.freebsd.org/security/advisories/FreeBSD-SA-26:08.rpcsec_gss.asc
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-4747
-                  · https://www.anthropic.com/research/mythos-preview
-                  · https://github.com/califio/publications/tree/main/MADBugs/CVE-2026-4747
-Checked on:       2026-11-26
+CVE: CVE-2026-4747
+Affected: FreeBSD 15.0-RELEASE before p5, 14.4-RELEASE before p1, 14.3-RELEASE before p10 and 13.5-RELEASE before p11 (the advisory says all supported versions). Only kernels with the kgssapi.ko module loaded, and userspace RPC servers using librpcgss_sec.
+Bug class: Stack-based buffer overflow (CWE-121, Stack-based Buffer Overflow)
+Severity: FreeBSD gives no score; CISA's enrichment of the record scores it 8.8, CVSS 3.1
+What it was: A routine that validates each RPCSEC_GSS packet copied part of the packet into a stack buffer without making sure the buffer was large enough. A malicious client could overflow it, and code execution in the kernel was possible through the NFS server. The advisory says triggering the overflow "does not require the client to authenticate itself first"; its impact section speaks of "an authenticated user that is able to send packets to the kernel's NFS server". Anthropic's account says an attacker can start "from an unauthenticated user anywhere on the internet".
+Found by: "Nicholas Carlini using Claude, Anthropic" (credit in the FreeBSD advisory and the CVE record)
+How it was found: with an AI model. Anthropic's own account says that after the initial request no human was involved in the discovery or in building the exploit.
+In the dark for: about 17 years, according to Anthropic; the advisory gives no date
+Exploited: no confirmed attacks; not in the CISA KEV catalog as of 2026-11-25. Working exploit code is public (published by Calif and linked from the CVE record).
+Fixed in: 2026-03-26: 15.0-RELEASE-p5, 14.4-RELEASE-p1, 14.3-RELEASE-p10, 13.5-RELEASE-p11 and the stable branches. The advisory lists no workaround.
+What to do: Update to a corrected release and reboot, as the advisory instructs. Kernels without kgssapi.ko loaded are not vulnerable.
+Sources: https://www.freebsd.org/security/advisories/FreeBSD-SA-26:08.rpcsec_gss.asc
+· https://cveawg.mitre.org/api/cve/CVE-2026-4747
+· https://www.anthropic.com/research/mythos-preview
+· https://github.com/califio/publications/tree/main/MADBugs/CVE-2026-4747
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

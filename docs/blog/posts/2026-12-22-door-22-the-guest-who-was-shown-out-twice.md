@@ -82,44 +82,25 @@ I rang Tobias. He upgraded to 7.2.14 in twenty minutes and asked what had kept m
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-23479
-Affected:         Redis (redis-server) 7.2.0 to before 8.6.3: by branch,
-                  7.2.0 to 7.2.13, 7.4.0 to 7.4.8, 8.2.0 to 8.2.5, 8.4.0 to
-                  8.4.2 and 8.6.0 to 8.6.2
-Bug class:        Use-after-free (CWE-416, Use After Free)
-Severity:         7.7, CVSS 4.0, as scored in the Redis advisory and the CVE
-                  record (assigned by GitHub)
-What it was:      When a blocked client was unblocked and its command run
-                  again, the code did not handle an error return telling it
-                  the client had been freed. If the client was evicted during
-                  that step, the server went on using it. An authenticated
-                  attacker could trigger this, and it may lead to remote code
-                  execution.
-Found by:         The Redis advisory says the issue "was reported by
-                  independent researcher Xint Code during the Wiz Zeroday
-                  Cloud event." The CVE record itself carries no credit.
-How it was found: by an AI tool, according to the finders: their write-up
-                  calls Xint Code "a fully autonomous AI-powered security
-                  analysis tool" and names no individual.
-In the dark for:  about 2 years 9 months (Redis 7.2.0 was released
-                  2023-08-15; fixed 2026-05-05). The finders trace it to two
-                  changes of January and March 2023, each harmless alone.
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25. The finders demonstrated a working exploit at a
-                  contest in December 2025.
-Fixed in:         Redis 7.2.14, 7.4.9, 8.2.6, 8.4.3 and 8.6.3, released
-                  2026-05-05. The fix checks the return value and stops using
-                  the client if it was freed.
-What to do:       Upgrade to the fixed release on your branch. Limit who can
-                  authenticate to Redis, and deny CONFIG to application users.
-Sources:          https://github.com/redis/redis/security/advisories/GHSA-93m2-935m-8rj3
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-23479
-                  · https://zeroday.cloud/blog/redis-cve-2026-23479-deep-dive
-                  · https://github.com/redis/redis/commit/c14e9925e571c3c8ecbeb8632fe834faa32175ea
-Checked on:       2026-11-26
+CVE: CVE-2026-23479
+Affected: Redis (redis-server) 7.2.0 to before 8.6.3: by branch, 7.2.0 to 7.2.13, 7.4.0 to 7.4.8, 8.2.0 to 8.2.5, 8.4.0 to 8.4.2 and 8.6.0 to 8.6.2
+Bug class: Use-after-free (CWE-416, Use After Free)
+Severity: 7.7, CVSS 4.0, as scored in the Redis advisory and the CVE record (assigned by GitHub)
+What it was: When a blocked client was unblocked and its command run again, the code did not handle an error return telling it the client had been freed. If the client was evicted during that step, the server went on using it. An authenticated attacker could trigger this, and it may lead to remote code execution.
+Found by: The Redis advisory says the issue "was reported by independent researcher Xint Code during the Wiz Zeroday Cloud event." The CVE record itself carries no credit.
+How it was found: by an AI tool, according to the finders: their write-up calls Xint Code "a fully autonomous AI-powered security analysis tool" and names no individual.
+In the dark for: about 2 years 9 months (Redis 7.2.0 was released 2023-08-15; fixed 2026-05-05). The finders trace it to two changes of January and March 2023, each harmless alone.
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25. The finders demonstrated a working exploit at a contest in December 2025.
+Fixed in: Redis 7.2.14, 7.4.9, 8.2.6, 8.4.3 and 8.6.3, released 2026-05-05. The fix checks the return value and stops using the client if it was freed.
+What to do: Upgrade to the fixed release on your branch. Limit who can authenticate to Redis, and deny CONFIG to application users.
+Sources: https://github.com/redis/redis/security/advisories/GHSA-93m2-935m-8rj3
+· https://cveawg.mitre.org/api/cve/CVE-2026-23479
+· https://zeroday.cloud/blog/redis-cve-2026-23479-deep-dive
+· https://github.com/redis/redis/commit/c14e9925e571c3c8ecbeb8632fe834faa32175ea
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

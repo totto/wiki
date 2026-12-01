@@ -80,45 +80,26 @@ Nobody in Kaldhavn was slow. A correction installed in a day is as fast as the l
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-133469
-Affected:         Xen Orchestra before 6.9.2, and 6.10.0 before 6.10.1
-                  (xo-server before 5.211.2, and 5.213.0 before 5.213.1)
-Bug class:        Authentication bypass (CWE-287, Improper Authentication;
-                  CWE-1287, Improper Validation of Specified Type of Input)
-Severity:         9.8, CVSS 3.1, as given in the CVE record (assigned by
-                  GitHub); Vates rates it Critical
-What it was:      The login token in a cookie could be supplied as an empty
-                  object where a string was expected. The token store treated
-                  that as an unfiltered lookup and returned its first token,
-                  and the caller was authenticated as that token's owner if
-                  the token had not expired. A further route then returned
-                  reusable login token IDs.
-Found by:         Filip Magic (@mad31k) and Christoffer Olsen, TDC NET
-                  Security (credit in the Vates advisory). The CVE record
-                  itself carries no credit.
+CVE: CVE-2026-133469
+Affected: Xen Orchestra before 6.9.2, and 6.10.0 before 6.10.1 (xo-server before 5.211.2, and 5.213.0 before 5.213.1)
+Bug class: Authentication bypass (CWE-287, Improper Authentication; CWE-1287, Improper Validation of Specified Type of Input)
+Severity: 9.8, CVSS 3.1, as given in the CVE record (assigned by GitHub); Vates rates it Critical
+What it was: The login token in a cookie could be supplied as an empty object where a string was expected. The token store treated that as an unfiltered lookup and returned its first token, and the caller was authenticated as that token's owner if the token had not expired. A further route then returned reusable login token IDs.
+Found by: Filip Magic (@mad31k) and Christoffer Olsen, TDC NET Security (credit in the Vates advisory). The CVE record itself carries no credit.
 How it was found: not stated
-In the dark for:  not stated
-Exploited:        yes. The Vates advisory of 2026-11-10 says the flaw "is
-                  actively exploited by a threat actor"; added to the CISA KEV
-                  catalog on 2026-11-25. When exploitation began is not
-                  stated; it was under way by the day the fix was released.
-Fixed in:         2026-11-10: Xen Orchestra 6.9.2 (stable) and 6.10.1
-                  (latest); xo-server 5.211.2 and 5.213.1. The fix accepts a
-                  token only if it is a non-empty string and builds the lookup
-                  from validated fields only.
-What to do:       Update. Do not expose Xen Orchestra to the internet. Look
-                  for the indicators in the Vates advisory. If it was entered,
-                  rotate every password and secret it uses, and reinstall if
-                  compromise is confirmed, as Vates advises.
-Sources:          https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-133469
-                  · https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2r3w-c2vx-fv5g
-                  · https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133469
-Checked on:       2026-11-26
+In the dark for: not stated
+Exploited: yes. The Vates advisory of 2026-11-10 says the flaw "is actively exploited by a threat actor"; added to the CISA KEV catalog on 2026-11-25. When exploitation began is not stated; it was under way by the day the fix was released.
+Fixed in: 2026-11-10: Xen Orchestra 6.9.2 (stable) and 6.10.1 (latest); xo-server 5.211.2 and 5.213.1. The fix accepts a token only if it is a non-empty string and builds the lookup from validated fields only.
+What to do: Update. Do not expose Xen Orchestra to the internet. Look for the indicators in the Vates advisory. If it was entered, rotate every password and secret it uses, and reinstall if compromise is confirmed, as Vates advises.
+Sources: https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062
+· https://cveawg.mitre.org/api/cve/CVE-2026-133469
+· https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2r3w-c2vx-fv5g
+· https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133469
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

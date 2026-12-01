@@ -64,40 +64,25 @@ He patched that one too. Then he looked up who had found the flaw. People, the v
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-27654
-Affected:         NGINX Open Source 0.5.13 to before 1.28.3, and 1.29.0 to
-                  before 1.29.7; NGINX Plus R32 to R36. Only when the
-                  configuration uses the DAV module's MOVE or COPY methods in a
-                  prefix location with an alias directive.
-Bug class:        Heap-based buffer overflow (CWE-122, Heap-based Buffer
-                  Overflow)
-Severity:         8.2, CVSS 3.1 (8.8, CVSS 4.0), as scored by F5
-What it was:      In the WebDAV module, the length of a rewritten destination
-                  path could be miscalculated, and the path was written past the
-                  end of its buffer. The result may be a crashed worker process,
-                  or source or destination file names changed outside the
-                  document root. The worker's low privileges limit the damage.
-Found by:         Calif.io in collaboration with Claude and Anthropic Research
-                  (F5's acknowledgement in the CVE record)
-How it was found: AI-assisted: Claude flagged the bug and produced a crash, with
-                  Calif researchers directing the work, per Calif's write-up
-In the dark for:  about 19 years (since version 0.5.13, February 2007)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         NGINX Open Source 1.28.3 and 1.29.7, both released 2026-03-24;
-                  NGINX Plus R36 P3, R35 P2 and R32 P5 (the record lists no fix
-                  for R33 or R34; move to a fixed release).
-What to do:       Upgrade to a fixed version. If you cannot yet, check whether
-                  any location combines DAV MOVE or COPY with an alias; most
-                  configurations do not.
-Sources:          https://my.f5.com/manage/s/article/K000160382
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-27654
-                  · https://www.openwall.com/lists/oss-security/2026/03/26/3
-                  · https://calif.io/research/nginx
-Checked on:       2026-11-26
+CVE: CVE-2026-27654
+Affected: NGINX Open Source 0.5.13 to before 1.28.3, and 1.29.0 to before 1.29.7; NGINX Plus R32 to R36. Only when the configuration uses the DAV module's MOVE or COPY methods in a prefix location with an alias directive.
+Bug class: Heap-based buffer overflow (CWE-122, Heap-based Buffer Overflow)
+Severity: 8.2, CVSS 3.1 (8.8, CVSS 4.0), as scored by F5
+What it was: In the WebDAV module, the length of a rewritten destination path could be miscalculated, and the path was written past the end of its buffer. The result may be a crashed worker process, or source or destination file names changed outside the document root. The worker's low privileges limit the damage.
+Found by: Calif.io in collaboration with Claude and Anthropic Research (F5's acknowledgement in the CVE record)
+How it was found: AI-assisted: Claude flagged the bug and produced a crash, with Calif researchers directing the work, per Calif's write-up
+In the dark for: about 19 years (since version 0.5.13, February 2007)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: NGINX Open Source 1.28.3 and 1.29.7, both released 2026-03-24; NGINX Plus R36 P3, R35 P2 and R32 P5 (the record lists no fix for R33 or R34; move to a fixed release).
+What to do: Upgrade to a fixed version. If you cannot yet, check whether any location combines DAV MOVE or COPY with an alias; most configurations do not.
+Sources: https://my.f5.com/manage/s/article/K000160382
+· https://cveawg.mitre.org/api/cve/CVE-2026-27654
+· https://www.openwall.com/lists/oss-security/2026/03/26/3
+· https://calif.io/research/nginx
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

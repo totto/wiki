@@ -852,3 +852,20 @@
 [data-md-color-scheme="slate"] .credential {
   background: rgba(255, 255, 255, 0.04);
 }
+
+/* === NIGHT DESK: factual box (mobile readability) ===
+   The "THE REAL ONE" boxes are plain code fences; by default Material gives
+   code blocks nowrap + horizontal scroll, which on a phone just cuts the
+   text off with no obvious affordance to swipe. Each field is a single
+   logical line (no hand-wrapped continuations), so letting it wrap is safe
+   and reads fine at any width. */
+.nd-facts pre,
+.nd-facts code {
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.nd-facts pre {
+  overflow-x: visible;
+}

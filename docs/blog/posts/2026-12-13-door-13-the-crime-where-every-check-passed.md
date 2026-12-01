@@ -72,42 +72,24 @@ She left the second bun by the cupboard door on her way out, which was absurd, a
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-8932
-Affected:         libcurl 7.7 to 8.20.0 (the curl command-line tool itself
-                  is not affected, per the advisory)
-Bug class:        Authentication bypass (CWE-305, Authentication Bypass by
-                  Primary Weakness)
-Severity:         Low, as rated by the curl project, which gives no CVSS score;
-                  CISA's enrichment of the record scores it 7.5, CVSS 3.1
-What it was:      libcurl keeps used connections in a pool and reuses one when
-                  a new transfer's setup matches. Some TLS client-certificate
-                  settings, in particular those for the private key, were left
-                  out of that comparison. A transfer could reuse a connection
-                  that had been authenticated with a different client
-                  identity.
-Found by:         "Reported-by: Joshua Rogers (Aisle Research)" and
-                  "Patched-by: Joshua Rogers (Aisle Research)" in the curl
-                  advisory; the fix commit names the same author
+CVE: CVE-2026-8932
+Affected: libcurl 7.7 to 8.20.0 (the curl command-line tool itself is not affected, per the advisory)
+Bug class: Authentication bypass (CWE-305, Authentication Bypass by Primary Weakness)
+Severity: Low, as rated by the curl project, which gives no CVSS score; CISA's enrichment of the record scores it 7.5, CVSS 3.1
+What it was: libcurl keeps used connections in a pool and reuses one when a new transfer's setup matches. Some TLS client-certificate settings, in particular those for the private key, were left out of that comparison. A transfer could reuse a connection that had been authenticated with a different client identity.
+Found by: "Reported-by: Joshua Rogers (Aisle Research)" and "Patched-by: Joshua Rogers (Aisle Research)" in the curl advisory; the fix commit names the same author
 How it was found: not stated. The advisory does not mention AI.
-In the dark for:  about 25 years 3 months (since curl 7.7, released
-                  2001-03-22; fixed 2026-06-24)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25. CISA's assessment notes a proof of concept; none
-                  is confirmed here.
-Fixed in:         curl 8.21.0, released 2026-06-24, six weeks after the report
-                  of 2026-05-13. The fix adds the client key and certificate
-                  type settings to the configuration that connection reuse and
-                  the TLS session cache compare.
-What to do:       Upgrade curl and libcurl to 8.21.0 or later. If you cannot,
-                  the project advises not reusing handles when client
-                  certificate details change.
-Sources:          https://curl.se/docs/CVE-2026-8932.html
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-8932
-                  · https://github.com/curl/curl/commit/7541ae569d82fb308a5e2d94916027da4fa3ba3e
-Checked on:       2026-11-26
+In the dark for: about 25 years 3 months (since curl 7.7, released 2001-03-22; fixed 2026-06-24)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25. CISA's assessment notes a proof of concept; none is confirmed here.
+Fixed in: curl 8.21.0, released 2026-06-24, six weeks after the report of 2026-05-13. The fix adds the client key and certificate type settings to the configuration that connection reuse and the TLS session cache compare.
+What to do: Upgrade curl and libcurl to 8.21.0 or later. If you cannot, the project advises not reusing handles when client certificate details change.
+Sources: https://curl.se/docs/CVE-2026-8932.html
+· https://cveawg.mitre.org/api/cve/CVE-2026-8932
+· https://github.com/curl/curl/commit/7541ae569d82fb308a5e2d94916027da4fa3ba3e
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

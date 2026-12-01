@@ -72,44 +72,25 @@ The temp logged off at seven minutes past midnight, and went.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-86805
-Affected:         GNU C Library (glibc) 2.14 to 2.44, in the dynamic loader
-                  (ld.so)
-Bug class:        Race condition (CWE-367, Time-of-check Time-of-use Race
-                  Condition)
-Severity:         6.3, CVSS 3.1, as scored by the glibc project
-What it was:      For setuid and setgid programs whose library search path
-                  uses $ORIGIN, the loader validated the normalised form of
-                  the path against the trusted directories but then opened
-                  the raw form. A local attacker who could hard-link such a
-                  program into a directory of their own and win a race could
-                  make it load their code with the program's privileges. It
-                  needs a program built in that particular way. The advisory
-                  notes: "Major Linux-based OS distributions ship with
-                  fs.protected_hardlinks enabled by default and mitigate the
-                  vulnerability."
-Found by:         Jann Horn (credit in the CVE record and the glibc advisory)
+CVE: CVE-2026-86805
+Affected: GNU C Library (glibc) 2.14 to 2.44, in the dynamic loader (ld.so)
+Bug class: Race condition (CWE-367, Time-of-check Time-of-use Race Condition)
+Severity: 6.3, CVSS 3.1, as scored by the glibc project
+What it was: For setuid and setgid programs whose library search path uses $ORIGIN, the loader validated the normalised form of the path against the trusted directories but then opened the raw form. A local attacker who could hard-link such a program into a directory of their own and win a race could make it load their code with the program's privileges. It needs a program built in that particular way. The advisory notes: "Major Linux-based OS distributions ship with fs.protected_hardlinks enabled by default and mitigate the vulnerability."
+Found by: Jann Horn (credit in the CVE record and the glibc advisory)
 How it was found: not stated
-In the dark for:  about 15 years (glibc 2.14 was released 2011-06-01; fix
-                  committed 2026-09-01)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         fix committed on 2026-09-01 for glibc 2.45 and backported
-                  to the 2.41 to 2.44 branches (advisory GLIBC-SA-2026-0022;
-                  CVE published 2026-09-22). The loader now normalises the
-                  path and opens exactly the path it validated. Debian 13
-                  (trixie): 2.41-12+deb13u5 (accepted for the stable point
-                  update on 2026-11-14); Debian 12 still listed as vulnerable.
-What to do:       Install your distribution's glibc update. Check that
-                  fs.protected_hardlinks is enabled.
-Sources:          https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0022
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-86805
-                  · https://sourceware.org/git/?p=glibc.git;a=commit;h=ed0c137b97eb940b4b64981e84ed806d3276edd9
-                  · https://security-tracker.debian.org/tracker/CVE-2026-86805
-Checked on:       2026-11-26
+In the dark for: about 15 years (glibc 2.14 was released 2011-06-01; fix committed 2026-09-01)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: fix committed on 2026-09-01 for glibc 2.45 and backported to the 2.41 to 2.44 branches (advisory GLIBC-SA-2026-0022; CVE published 2026-09-22). The loader now normalises the path and opens exactly the path it validated. Debian 13 (trixie): 2.41-12+deb13u5 (accepted for the stable point update on 2026-11-14); Debian 12 still listed as vulnerable.
+What to do: Install your distribution's glibc update. Check that fs.protected_hardlinks is enabled.
+Sources: https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0022
+· https://cveawg.mitre.org/api/cve/CVE-2026-86805
+· https://sourceware.org/git/?p=glibc.git;a=commit;h=ed0c137b97eb940b4b64981e84ed806d3276edd9
+· https://security-tracker.debian.org/tracker/CVE-2026-86805
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

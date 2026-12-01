@@ -80,47 +80,25 @@ The cross went green at ten past midnight.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-12537
-Affected:         Gemini CLI before 0.39.1 (and before 0.40.0-preview.3); the
-                  run-gemini-cli GitHub Action before 0.1.22
-Bug class:        Trust-boundary flaw leading to command execution (CWE-20,
-                  Improper Input Validation, in the CVE record; the advisory
-                  also lists CWE-77, CWE-78 and CWE-200)
-Severity:         10.0, CVSS 4.0, in the CVE record (assigned by Google);
-                  10.0, CVSS 3.1, in the advisory
-What it was:      In headless mode, as used in CI, Gemini CLI automatically
-                  trusted the workspace folder it ran in and loaded
-                  configuration and environment variables from its .gemini
-                  directory. In a workflow that handles untrusted input, such
-                  as pull requests from outsiders, a crafted file there could
-                  run commands on the CI host before the sandbox started.
-Found by:         sources differ. CVE record: "Elad Meged of Novee Security"
-                  and "Devansh Batham". The advisory credits Elad Meged,
-                  Novee Security, and Dan Lisichkin, Pillar Security research
-                  team.
+CVE: CVE-2026-12537
+Affected: Gemini CLI before 0.39.1 (and before 0.40.0-preview.3); the run-gemini-cli GitHub Action before 0.1.22
+Bug class: Trust-boundary flaw leading to command execution (CWE-20, Improper Input Validation, in the CVE record; the advisory also lists CWE-77, CWE-78 and CWE-200)
+Severity: 10.0, CVSS 4.0, in the CVE record (assigned by Google); 10.0, CVSS 3.1, in the advisory
+What it was: In headless mode, as used in CI, Gemini CLI automatically trusted the workspace folder it ran in and loaded configuration and environment variables from its .gemini directory. In a workflow that handles untrusted input, such as pull requests from outsiders, a crafted file there could run commands on the CI host before the sandbox started.
+Found by: sources differ. CVE record: "Elad Meged of Novee Security" and "Devansh Batham". The advisory credits Elad Meged, Novee Security, and Dan Lisichkin, Pillar Security research team.
 How it was found: not stated
-In the dark for:  not stated (Gemini CLI was first published on 2025-06-25)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         Gemini CLI 0.39.1, on npm 2026-04-24, and run-gemini-cli
-                  0.1.22; advisory published 2026-04-24. Headless mode now
-                  behaves like interactive mode: a folder must be explicitly
-                  trusted before its files are processed. Workflows that
-                  relied on the old behaviour stop loading workspace settings
-                  until they are updated. The same release also makes --yolo
-                  mode respect tool allowlists.
-What to do:       Update. Review every workflow that uses the Action. Set
-                  GEMINI_TRUST_WORKSPACE only for trusted inputs; for
-                  untrusted inputs follow the project's hardening guidance
-                  first.
-Sources:          https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-12537
-                  · https://github.com/google-github-actions/run-gemini-cli/blob/main/docs/trust-guidance.md
-                  · https://registry.npmjs.org/@google%2Fgemini-cli
-Checked on:       2026-11-26
+In the dark for: not stated (Gemini CLI was first published on 2025-06-25)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: Gemini CLI 0.39.1, on npm 2026-04-24, and run-gemini-cli 0.1.22; advisory published 2026-04-24. Headless mode now behaves like interactive mode: a folder must be explicitly trusted before its files are processed. Workflows that relied on the old behaviour stop loading workspace settings until they are updated. The same release also makes --yolo mode respect tool allowlists.
+What to do: Update. Review every workflow that uses the Action. Set GEMINI_TRUST_WORKSPACE only for trusted inputs; for untrusted inputs follow the project's hardening guidance first.
+Sources: https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g
+· https://cveawg.mitre.org/api/cve/CVE-2026-12537
+· https://github.com/google-github-actions/run-gemini-cli/blob/main/docs/trust-guidance.md
+· https://registry.npmjs.org/@google%2Fgemini-cli
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

@@ -74,44 +74,25 @@ Hull looked at the amber line for some time. Then she went and put the kettle on
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-34182
-Affected:         OpenSSL 4.0.0, 3.6.0 to 3.6.2, 3.5.0 to 3.5.6, 3.4.0 to 3.4.5
-                  and 3.0.0 to 3.0.20. OpenSSL 1.1.1 and 1.0.2 are not
-                  affected; the FIPS modules are not affected.
-Bug class:        Missing integrity check (CWE-354, Improper Validation of
-                  Integrity Check Value)
-Severity:         Moderate, as rated by OpenSSL, which gives no CVSS score;
-                  CISA's enrichment of the record scores it 9.1, CVSS 3.1
-What it was:      When opening CMS AuthEnvelopedData messages, OpenSSL did not
-                  check the cipher and tag-length fields well enough. A message
-                  could name a cipher that does no authentication, or cut the
-                  authentication tag to one byte, and still be decrypted as
-                  valid. An attacker could get forged content accepted and, where
-                  the application reveals whether decryption succeeded, use
-                  that as an oracle to gain the equivalent of the message key.
-Found by:         "reported on 12th March 2026 by Asim Viladi Oglu Manizada, on
-                  17th April 2026 by Alex Gaynor (Anthropic), on 27th May 2026
-                  by Ying Dong, and on 28th May 2026 by Haiyang Huang." The fix
-                  was developed by Neil Horman.
+CVE: CVE-2026-34182
+Affected: OpenSSL 4.0.0, 3.6.0 to 3.6.2, 3.5.0 to 3.5.6, 3.4.0 to 3.4.5 and 3.0.0 to 3.0.20. OpenSSL 1.1.1 and 1.0.2 are not affected; the FIPS modules are not affected.
+Bug class: Missing integrity check (CWE-354, Improper Validation of Integrity Check Value)
+Severity: Moderate, as rated by OpenSSL, which gives no CVSS score; CISA's enrichment of the record scores it 9.1, CVSS 3.1
+What it was: When opening CMS AuthEnvelopedData messages, OpenSSL did not check the cipher and tag-length fields well enough. A message could name a cipher that does no authentication, or cut the authentication tag to one byte, and still be decrypted as valid. An attacker could get forged content accepted and, where the application reveals whether decryption succeeded, use that as an oracle to gain the equivalent of the message key.
+Found by: "reported on 12th March 2026 by Asim Viladi Oglu Manizada, on 17th April 2026 by Alex Gaynor (Anthropic), on 27th May 2026 by Ying Dong, and on 28th May 2026 by Haiyang Huang." The fix was developed by Neil Horman.
 How it was found: not stated, for any of the four reporters
-In the dark for:  about 4 years 9 months (support for these messages was
-                  added in OpenSSL 3.0.0, 2021-09-07; fixed 2026-06-09)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         OpenSSL 4.0.1, 3.6.3, 3.5.7, 3.4.6 and 3.0.21, 2026-06-09.
-                  The fix rejects ciphers without authentication for these
-                  messages and requires a tag of 4 to 16 bytes.
-What to do:       Upgrade OpenSSL to the fixed release on your branch. Find the
-                  products that carry their own copy of OpenSSL and handle
-                  CMS messages, and ask their makers for an update.
-Sources:          https://openssl-library.org/news/secadv/20260609.txt
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-34182
-                  · https://github.com/openssl/openssl/commit/9fd97f8cfdc2c0be214998de3b2b55c8edf6c7ac
-                  · https://raw.githubusercontent.com/openssl/openssl/openssl-3.0/CHANGES.md
-Checked on:       2026-11-26
+In the dark for: about 4 years 9 months (support for these messages was added in OpenSSL 3.0.0, 2021-09-07; fixed 2026-06-09)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: OpenSSL 4.0.1, 3.6.3, 3.5.7, 3.4.6 and 3.0.21, 2026-06-09. The fix rejects ciphers without authentication for these messages and requires a tag of 4 to 16 bytes.
+What to do: Upgrade OpenSSL to the fixed release on your branch. Find the products that carry their own copy of OpenSSL and handle CMS messages, and ask their makers for an update.
+Sources: https://openssl-library.org/news/secadv/20260609.txt
+· https://cveawg.mitre.org/api/cve/CVE-2026-34182
+· https://github.com/openssl/openssl/commit/9fd97f8cfdc2c0be214998de3b2b55c8edf6c7ac
+· https://raw.githubusercontent.com/openssl/openssl/openssl-3.0/CHANGES.md
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

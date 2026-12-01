@@ -84,44 +84,24 @@ Hull hung the key on its hook, where it had been all evening, and where it had b
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-54316
-Affected:         Claude Code 0.2.54 to before 2.1.163
-Bug class:        Over-broad allowlist enabling data exfiltration by prompt
-                  injection (CWE-183, Permissive List of Allowed Inputs;
-                  CWE-200; CWE-515)
-Severity:         6.0 (Moderate), CVSS 4.0, as scored in Anthropic's advisory
-                  and the CVE record (assigned by GitHub)
-What it was:      The hostname huggingface.co was pre-approved as a whole for
-                  the WebFetch tool, so any path on it, including repositories
-                  an attacker controls, was fetched without a permission
-                  prompt. An attacker able to inject untrusted content into a
-                  Claude Code session could direct it to request files in
-                  their repository, which the site counts as downloads, and
-                  so signal out data the tool could access. The advisory
-                  notes: "Reliably exploiting this required the ability to
-                  add untrusted content into a Claude Code context window."
-Found by:         "Thank you to hackerone.com/novee for reporting this issue."
-                  (Anthropic's advisory)
+CVE: CVE-2026-54316
+Affected: Claude Code 0.2.54 to before 2.1.163
+Bug class: Over-broad allowlist enabling data exfiltration by prompt injection (CWE-183, Permissive List of Allowed Inputs; CWE-200; CWE-515)
+Severity: 6.0 (Moderate), CVSS 4.0, as scored in Anthropic's advisory and the CVE record (assigned by GitHub)
+What it was: The hostname huggingface.co was pre-approved as a whole for the WebFetch tool, so any path on it, including repositories an attacker controls, was fetched without a permission prompt. An attacker able to inject untrusted content into a Claude Code session could direct it to request files in their repository, which the site counts as downloads, and so signal out data the tool could access. The advisory notes: "Reliably exploiting this required the ability to add untrusted content into a Claude Code context window."
+Found by: "Thank you to hackerone.com/novee for reporting this issue." (Anthropic's advisory)
 How it was found: not stated
-In the dark for:  about 14 months (0.2.54 was published 2025-03-25; 2.1.163 on
-                  2026-06-04)
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25
-Fixed in:         Claude Code 2.1.163, on npm 2026-06-04; advisory published
-                  2026-06-13. "Users on standard Claude Code auto-update have
-                  received this fix already; users performing manual updates
-                  are advised to update to the latest version." The advisory
-                  does not describe the code change.
-What to do:       Leave auto-update on, or update to 2.1.163 or later. For any
-                  agent: pre-approve exact locations, not whole sites, and
-                  treat text the agent reads as data.
-Sources:          https://github.com/anthropics/claude-code/security/advisories/GHSA-fg94-h982-f3mm
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-54316
-                  · https://registry.npmjs.org/@anthropic-ai%2Fclaude-code
-Checked on:       2026-11-26
+In the dark for: about 14 months (0.2.54 was published 2025-03-25; 2.1.163 on 2026-06-04)
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: Claude Code 2.1.163, on npm 2026-06-04; advisory published 2026-06-13. "Users on standard Claude Code auto-update have received this fix already; users performing manual updates are advised to update to the latest version." The advisory does not describe the code change.
+What to do: Leave auto-update on, or update to 2.1.163 or later. For any agent: pre-approve exact locations, not whole sites, and treat text the agent reads as data.
+Sources: https://github.com/anthropics/claude-code/security/advisories/GHSA-fg94-h982-f3mm
+· https://cveawg.mitre.org/api/cve/CVE-2026-54316
+· https://registry.npmjs.org/@anthropic-ai%2Fclaude-code
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

@@ -90,47 +90,26 @@ She hung the brass key on her own hook, where it would stay, and pinched out the
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-41651 ("Pack2TheRoot")
-Affected:         PackageKit 1.0.2 to 1.3.4
-Bug class:        Race condition (CWE-367, Time-of-check Time-of-use Race
-                  Condition)
-Severity:         8.8, CVSS 3.1, as given in the CVE record (assigned by
-                  GitHub)
-What it was:      PackageKit authorised a transaction and read its flags
-                  later, when the work was carried out. A second call could
-                  overwrite those flags in between. A local unprivileged user
-                  could turn a harmless, authorised request into a real one
-                  and install packages as root without authentication.
-Found by:         Deutsche Telekom's Red Team (Telekom's own write-up). The
-                  CVE record itself carries no credit.
-How it was found: AI-assisted and human-verified, per Telekom: "By guiding
-                  the AI-assisted research into a specific direction", using
-                  Claude Opus; the finding was "manually reviewed and
-                  verified" before it was reported.
-In the dark for:  about 11 years 5 months (PackageKit 1.0.2 was tagged
-                  2014-11-10; fixed 2026-04-22). Telekom says "over 12 years"
-                  and thinks the flaw likely dates from 0.8.1 (2012).
-Exploited:        no known exploitation; not in the CISA KEV catalog as of
-                  2026-11-25. Telekom withheld its own proof of concept, but
-                  its timeline records a public exploit by others on GitHub on
-                  2026-04-23, the day after the release.
-Fixed in:         PackageKit 1.3.5, 2026-04-22, fourteen days after the
-                  report of 2026-04-08. The fix refuses method calls on a
-                  transaction that is no longer new. Debian: DSA-6226-1,
-                  2026-04-22 (bookworm 1.2.6-5+deb12u1, trixie
-                  1.3.1-1+deb13u1).
-What to do:       Install your distribution's PackageKit update. Find the
-                  machines whose updates wait for somebody to click, and
-                  decide who that somebody is.
-Sources:          https://github.security.telekom.com/2026/04/pack2theroot-linux-local-privilege-escalation.html
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-41651
-                  · https://github.com/PackageKit/PackageKit/commit/76cfb675fb31acc3ad5595d4380bfff56d2a8697
-                  · https://security-tracker.debian.org/tracker/CVE-2026-41651
-                  · http://www.openwall.com/lists/oss-security/2026/04/22/6
-Checked on:       2026-11-26
+CVE: CVE-2026-41651 ("Pack2TheRoot")
+Affected: PackageKit 1.0.2 to 1.3.4
+Bug class: Race condition (CWE-367, Time-of-check Time-of-use Race Condition)
+Severity: 8.8, CVSS 3.1, as given in the CVE record (assigned by GitHub)
+What it was: PackageKit authorised a transaction and read its flags later, when the work was carried out. A second call could overwrite those flags in between. A local unprivileged user could turn a harmless, authorised request into a real one and install packages as root without authentication.
+Found by: Deutsche Telekom's Red Team (Telekom's own write-up). The CVE record itself carries no credit.
+How it was found: AI-assisted and human-verified, per Telekom: "By guiding the AI-assisted research into a specific direction", using Claude Opus; the finding was "manually reviewed and verified" before it was reported.
+In the dark for: about 11 years 5 months (PackageKit 1.0.2 was tagged 2014-11-10; fixed 2026-04-22). Telekom says "over 12 years" and thinks the flaw likely dates from 0.8.1 (2012).
+Exploited: no known exploitation; not in the CISA KEV catalog as of 2026-11-25. Telekom withheld its own proof of concept, but its timeline records a public exploit by others on GitHub on 2026-04-23, the day after the release.
+Fixed in: PackageKit 1.3.5, 2026-04-22, fourteen days after the report of 2026-04-08. The fix refuses method calls on a transaction that is no longer new. Debian: DSA-6226-1, 2026-04-22 (bookworm 1.2.6-5+deb12u1, trixie 1.3.1-1+deb13u1).
+What to do: Install your distribution's PackageKit update. Find the machines whose updates wait for somebody to click, and decide who that somebody is.
+Sources: https://github.security.telekom.com/2026/04/pack2theroot-linux-local-privilege-escalation.html
+· https://cveawg.mitre.org/api/cve/CVE-2026-41651
+· https://github.com/PackageKit/PackageKit/commit/76cfb675fb31acc3ad5595d4380bfff56d2a8697
+· https://security-tracker.debian.org/tracker/CVE-2026-41651
+· http://www.openwall.com/lists/oss-security/2026/04/22/6
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

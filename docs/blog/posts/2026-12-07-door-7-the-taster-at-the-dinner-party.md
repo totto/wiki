@@ -79,53 +79,26 @@ The cupboard, to its credit, said nothing.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-33634
-Affected:         Trivy 0.69.4 (binary and container image); the trivy-action
-                  GitHub Action, version tags 0.0.1 to 0.34.2 (76 of 77 tags);
-                  the setup-trivy GitHub Action, 0.2.0 to 0.2.6 before 0.2.6 was
-                  re-created; Docker Hub images 0.69.5 and 0.69.6. The CVE
-                  record also lists LiteLLM 1.82.7 to 1.82.8 and telnyx 4.87.1
-                  to 4.87.2.
-Bug class:        Supply-chain compromise (CWE-506, Embedded Malicious Code)
-Severity:         9.4, CVSS 4.0, as given in the CVE record (assigned by GitHub)
-What it was:      On 19 March 2026 an attacker used compromised credentials to
-                  publish a malicious Trivy release and to repoint the version
-                  tags of two GitHub Actions at credential-stealing code. The
-                  code ran before the real scan and collected the secrets a
-                  build pipeline could reach. It continued an attack begun in
-                  late February: an earlier credential rotation had not revoked
-                  everything at once.
-Found by:         not publicly credited. Aqua's account says: "The Trivy team
-                  identified and contained the attack".
+CVE: CVE-2026-33634
+Affected: Trivy 0.69.4 (binary and container image); the trivy-action GitHub Action, version tags 0.0.1 to 0.34.2 (76 of 77 tags); the setup-trivy GitHub Action, 0.2.0 to 0.2.6 before 0.2.6 was re-created; Docker Hub images 0.69.5 and 0.69.6. The CVE record also lists LiteLLM 1.82.7 to 1.82.8 and telnyx 4.87.1 to 4.87.2.
+Bug class: Supply-chain compromise (CWE-506, Embedded Malicious Code)
+Severity: 9.4, CVSS 4.0, as given in the CVE record (assigned by GitHub)
+What it was: On 19 March 2026 an attacker used compromised credentials to publish a malicious Trivy release and to repoint the version tags of two GitHub Actions at credential-stealing code. The code ran before the real scan and collected the secrets a build pipeline could reach. It continued an attack begun in late February: an earlier credential rotation had not revoked everything at once.
+Found by: not publicly credited. Aqua's account says: "The Trivy team identified and contained the attack".
 How it was found: not stated
-In the dark for:  hours, not years. The altered trivy-action tags were live for
-                  about 12 hours (19 March about 17:43 to 20 March about 05:40
-                  UTC), setup-trivy for about 4 hours, the 0.69.4 release for
-                  about 3 hours 20 minutes.
-Exploited:        yes, it was an attack; added to the CISA KEV catalog on
-                  2026-03-26. Aqua's account does not state confirmed victims.
-                  LiteLLM says it believes the theft of its own PyPI
-                  publishing access, and its malicious releases 1.82.7 and
-                  1.82.8 on 24 March, came through the Trivy step in its CI.
-Fixed in:         safe versions are Trivy 0.69.2 and 0.69.3, trivy-action
-                  0.35.0 and setup-trivy 0.2.6; the malicious releases, tags
-                  and images were removed.
-What to do:       Check whether a pipeline ran an affected version on 19 to 20
-                  March 2026 (22 to 23 March for the Docker Hub images). If it
-                  may have, treat every secret it could reach as exposed and
-                  rotate it. Look for a repository named tpcp-docs in your
-                  GitHub organisation. Pin Actions to full commit hashes, not
-                  version tags. A trivy-action pinned to a commit older than
-                  2025-04-09 still fetched setup-trivy by tag.
-Sources:          https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
-                  · https://cveawg.mitre.org/api/cve/CVE-2026-33634
-                  · https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know/
-                  · https://docs.litellm.ai/blog/security-update-march-2026
-                  · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33634
-Checked on:       2026-11-26
+In the dark for: hours, not years. The altered trivy-action tags were live for about 12 hours (19 March about 17:43 to 20 March about 05:40 UTC), setup-trivy for about 4 hours, the 0.69.4 release for about 3 hours 20 minutes.
+Exploited: yes, it was an attack; added to the CISA KEV catalog on 2026-03-26. Aqua's account does not state confirmed victims. LiteLLM says it believes the theft of its own PyPI publishing access, and its malicious releases 1.82.7 and 1.82.8 on 24 March, came through the Trivy step in its CI.
+Fixed in: safe versions are Trivy 0.69.2 and 0.69.3, trivy-action 0.35.0 and setup-trivy 0.2.6; the malicious releases, tags and images were removed.
+What to do: Check whether a pipeline ran an affected version on 19 to 20 March 2026 (22 to 23 March for the Docker Hub images). If it may have, treat every secret it could reach as exposed and rotate it. Look for a repository named tpcp-docs in your GitHub organisation. Pin Actions to full commit hashes, not version tags. A trivy-action pinned to a commit older than 2025-04-09 still fetched setup-trivy by tag.
+Sources: https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
+· https://cveawg.mitre.org/api/cve/CVE-2026-33634
+· https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know/
+· https://docs.litellm.ai/blog/security-update-march-2026
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33634
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.

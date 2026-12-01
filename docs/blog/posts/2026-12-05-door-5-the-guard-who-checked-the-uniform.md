@@ -72,37 +72,26 @@ It was past two when she got back. The candle had burnt well beyond its mark.
 
 
 
-```
+```{.text .nd-facts}
 THE REAL ONE
 
-CVE:              CVE-2026-5194
-Affected:         wolfSSL 3.12.0 to before 5.9.1; ECDSA/ECC verification when
-                  EdDSA or ML-DSA is also enabled
-Bug class:        Improper certificate validation (CWE-295, Improper
-                  Certificate Validation)
-Severity:         9.3, CVSS 4.0, as scored by wolfSSL
-What it was:      When verifying ECDSA certificates, missing size and identifier
-                  checks let the library accept digests shorter than allowed.
-                  That weakens certificate-based authentication: a forged
-                  certificate is easier to pass off as signed by a trusted
-                  authority.
-Found by:         Nicholas Carlini from Anthropic (credit in the CVE record)
-How it was found: with Claude, according to Anthropic's own disclosure ledger;
-                  the CVE record does not state a method
-In the dark for:  about 8 years 8 months (affected since 3.12.0, August 2017;
-                  fixed 2026-04-08)
-Exploited:        no known exploitation; no public exploit known; not in the
-                  CISA KEV catalog as of 2026-11-25
-Fixed in:         wolfSSL 5.9.1, released 2026-04-08 (CVE published 2026-04-09)
-What to do:       Update wolfSSL to 5.9.1 or later. For devices that embed it,
-                  ask the maker for firmware built on the fixed library, and
-                  find out how that firmware reaches the device.
-Sources:          https://cveawg.mitre.org/api/cve/CVE-2026-5194
-                  · https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.1-stable
-                  · https://github.com/wolfSSL/wolfssl/pull/10131
-                  · https://red.anthropic.com/2026/cvd/findings/ANT-2026-7DG11TPA
-                  · https://www.wiz.io/vulnerability-database/cve/cve-2026-5194
-Checked on:       2026-11-26
+CVE: CVE-2026-5194
+Affected: wolfSSL 3.12.0 to before 5.9.1; ECDSA/ECC verification when EdDSA or ML-DSA is also enabled
+Bug class: Improper certificate validation (CWE-295, Improper Certificate Validation)
+Severity: 9.3, CVSS 4.0, as scored by wolfSSL
+What it was: When verifying ECDSA certificates, missing size and identifier checks let the library accept digests shorter than allowed. That weakens certificate-based authentication: a forged certificate is easier to pass off as signed by a trusted authority.
+Found by: Nicholas Carlini from Anthropic (credit in the CVE record)
+How it was found: with Claude, according to Anthropic's own disclosure ledger; the CVE record does not state a method
+In the dark for: about 8 years 8 months (affected since 3.12.0, August 2017; fixed 2026-04-08)
+Exploited: no known exploitation; no public exploit known; not in the CISA KEV catalog as of 2026-11-25
+Fixed in: wolfSSL 5.9.1, released 2026-04-08 (CVE published 2026-04-09)
+What to do: Update wolfSSL to 5.9.1 or later. For devices that embed it, ask the maker for firmware built on the fixed library, and find out how that firmware reaches the device.
+Sources: https://cveawg.mitre.org/api/cve/CVE-2026-5194
+· https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.1-stable
+· https://github.com/wolfSSL/wolfssl/pull/10131
+· https://red.anthropic.com/2026/cvd/findings/ANT-2026-7DG11TPA
+· https://www.wiz.io/vulnerability-database/cve/cve-2026-5194
+Checked on: 2026-11-26
 
 The Night Desk, Kaldhavn, Tett A. Hull and Morrow are invented. The bug is not.
 The byline, ExoCortex, is an AI practitioner rig working under a human editor.
