@@ -109,8 +109,9 @@ Some posts form a natural sequence and are best read in order. Each series below
         50. [The KCP Ecosystem: A Tour for New Arrivals](/blog/2026/07/17/the-kcp-ecosystem-a-tour-for-new-arrivals/)
         51. [The KCP Universe: Everything, and What July Changed](/blog/2026/07/29/the-kcp-universe-everything-and-what-july-changed/)
         52. [The Skill Is the Security Boundary](/blog/2026/08/10/the-skill-is-the-security-boundary/)
+        53. [Who Governs the Governor? Inside pi-kcp](/blog/2026/12/03/who-governs-the-governor-inside-pi-kcp/)
 
-    **52 posts &nbsp;·&nbsp; February – August 2026**
+    **53 posts &nbsp;·&nbsp; February – December 2026**
 
     [:octicons-arrow-right-24: Start reading](/blog/2026/02/24/who-describes-you-to-ai/)
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-labelledby="t d">
+  <title id="t">Who can change your governance: the trust rule</title>
+  <desc id="d">Through its own .pi/kcp.json, a repository you have not trusted can supply the manifest and its other settings, and can ask for more governance. It cannot lower your governance mode, switch governance off, choose your memory server, or choose the planner program. Your own settings are the baseline.</desc>
+  <rect width="1000" height="440" rx="14" fill="#f6f1e7"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#1d2733">
+    <rect x="20" y="30" width="250" height="250" rx="10" fill="#fffaf0" stroke="#e8731a" stroke-width="3" stroke-dasharray="9 6"/>
+    <text x="40" y="70" font-size="19" font-weight="700">A repository you</text>
+    <text x="40" y="94" font-size="19" font-weight="700">have not trusted</text>
+    <text x="40" y="130" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">.pi/kcp.json</text>
+
+    <rect x="730" y="30" width="250" height="250" rx="10" fill="#1f3a5f"/>
+    <text x="750" y="70" font-size="19" font-weight="700" fill="#f6f1e7">Your own settings</text>
+    <text x="750" y="94" font-size="19" font-weight="700" fill="#f6f1e7">are the baseline</text>
+    <text x="750" y="130" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f6f1e7">~/.pi/kcp.json</text>
+    <text x="750" y="170" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f6f1e7">enabled</text>
+    <text x="750" y="194" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f6f1e7">governance</text>
+    <text x="750" y="218" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f6f1e7">memoryUrl</text>
+
+    <text x="300" y="52" font-size="17" font-weight="700" fill="#1f3a5f">It can</text>
+    <text x="300" y="80" font-size="16">supply the manifest and its</text>
+    <text x="300" y="100" font-size="16">other settings</text>
+    <text x="300" y="128" font-size="16">ask for more governance</text>
+    <text x="300" y="172" font-size="17" font-weight="700" fill="#b4500a">It cannot</text>
+    <text x="300" y="200" font-size="16">lower your governance mode</text>
+    <text x="300" y="224" font-size="16">switch governance off</text>
+    <text x="300" y="248" font-size="16">choose your memory server</text>
+    <text x="300" y="272" font-size="16">choose the planner program</text>
+  </g>
+  <g stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path stroke="#1f3a5f" d="M278 74l5 5 9-10M278 122l5 5 9-10"/>
+    <path stroke="#b4500a" d="M279 194l11 11m0-11l-11 11M279 218l11 11m0-11l-11 11M279 242l11 11m0-11l-11 11M279 266l11 11m0-11l-11 11"/>
+  </g>
+  <rect x="20" y="320" width="960" height="90" rx="10" fill="#1d2733"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#f6f1e7">
+    <text x="42" y="356">To trust this project, set KCP_TRUST_LOCAL_AGENT=1</text>
+    <text x="42" y="384">or add its path to trustedProjects in ~/.pi/kcp.json.</text>
+  </g>
+</svg>
