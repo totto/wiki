@@ -6870,6 +6870,70 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2026-12-03 20:00:00+00:00">December 3, 2026</time></li>
+        
+          <li class="md-meta__item">
+            in
+            
+              <a href="category/governance-trust--compliance/" class="md-meta__link">Governance, Trust &amp; Compliance</a>, 
+              <a href="category/ai-agents--the-agentic-web/" class="md-meta__link">AI Agents &amp; the Agentic Web</a>, 
+              <a href="category/knowledge-context-protocol/" class="md-meta__link">Knowledge Context Protocol</a></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              8 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="who-governs-the-governor-inside-pi-kcp"><a class="toclink" href="2026/12/03/who-governs-the-governor-inside-pi-kcp/">Who Governs the Governor? Inside pi-kcp</a></h2>
+<figure>
+<p><img alt="A pull cord behind a locked glass cover in a long corridor." loading="lazy" src="/assets/images/blog/who-governs-the-governor/hero.webp" width="502" />
+  </p>
+<figcaption>Who is allowed to tell an agent to stop?</figcaption>
+</figure>
+<p><em>The illustrations in this post are generated and carry no claims. The text is the record.</em></p>
+<p>On 3 December we started a real Pi session (Pi 1.8.0, pi-kcp v0.17.0 source) in a repository we had not trusted. Its own configuration file asked for governance disabled, mode "off", and a memory server of its own choosing.</p>
+<p>Two warnings were printed at session start. Then we typed <code>/kcp govern status</code>. The third line below is the first of the five that command prints; the rest is cut. The <code>[warning]</code> and <code>[info]</code> labels show the level each message carries.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>[warning] pi-kcp: this repository's .pi/kcp.json sets memoryUrl (http://localhost:7799); it is ignored because the project is not trusted, so prompts that trigger a recall go to http://localhost:7735. To trust this project, set KCP_TRUST_LOCAL_AGENT=1 or add its path to trustedProjects in ~/.pi/kcp.json.
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>[warning] pi-kcp: this repository's .pi/kcp.json asks for governance "off", below your "tool"; it is ignored because the project is not trusted. To trust this project, set KCP_TRUST_LOCAL_AGENT=1 or add its path to trustedProjects in ~/.pi/kcp.json.
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>[info] pi-kcp governance: tool (from configuration)
+</span></code></pre></div>
+<p>The governor said no, said why, and said how we could overrule it if we meant to.</p>
+<p>That is the question we care most about with a governed agent: who is allowed to tell it to stop.</p>
+
+    
+      <nav class="md-post__action">
+        <a href="2026/12/03/who-governs-the-governor-inside-pi-kcp/">
+          Continue reading
+        </a>
+      </nav>
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+      <nav class="md-post__authors md-typeset">
+        
+          <span class="md-author">
+            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
+          </span>
+        
+      </nav>
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2026-12-03 05:00:00+00:00">December 3, 2026</time></li>
         
           <li class="md-meta__item">
@@ -7333,56 +7397,6 @@
   </div>
 </article>
       
-        <article class="md-post md-post--excerpt">
-  <header class="md-post__header">
-    
-      <nav class="md-post__authors md-typeset">
-        
-          <span class="md-author">
-            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
-          </span>
-        
-      </nav>
-    
-    <div class="md-post__meta md-meta">
-      <ul class="md-meta__list">
-        <li class="md-meta__item">
-          <time datetime="2026-09-28 20:00:00+00:00">September 28, 2026</time></li>
-        
-          <li class="md-meta__item">
-            in
-            
-              <a href="category/ai-agents/" class="md-meta__link">AI Agents</a>, 
-              <a href="category/engineering/" class="md-meta__link">Engineering</a></li>
-        
-        
-          
-          <li class="md-meta__item">
-            
-              7 min read
-            
-          </li>
-        
-        
-      </ul>
-      
-    </div>
-  </header>
-  <div class="md-post__content md-typeset">
-    <h2 id="we-asked-the-team-to-design-its-own-upgrade-it-told-us-not-to-build-it"><a class="toclink" href="2026/09/28/we-asked-the-team-to-design-its-own-upgrade-it-told-us-not-to-build-it/">We Asked the Team to Design Its Own Upgrade. It Told Us Not To Build It.</a></h2>
-<p><em>Last time, we said we'd find out what breaks in this pattern by running it again, and tell you when it does. We ran it a fourth time, on the most tempting target there is: we asked the worker/panel/orchestrator team to design its own successor. It found problems with the design — including one it almost didn't tell us about.</em></p>
-
-    
-      <nav class="md-post__action">
-        <a href="2026/09/28/we-asked-the-team-to-design-its-own-upgrade-it-told-us-not-to-build-it/">
-          Continue reading
-        </a>
-      </nav>
-    
-    
-  </div>
-</article>
-      
       
         
           
@@ -7390,7 +7404,7 @@
 
 
 <nav class="md-pagination">
-  <span class="md-pagination__current">1</span> <a class="md-pagination__link" href="page/2/">2</a> <a class="md-pagination__link" href="page/3/">3</a> <span class="md-pagination__dots">..</span> <a class="md-pagination__link" href="page/22/">22</a>
+  <span class="md-pagination__current">1</span> <a class="md-pagination__link" href="page/2/">2</a> <a class="md-pagination__link" href="page/3/">3</a> <span class="md-pagination__dots">..</span> <a class="md-pagination__link" href="page/23/">23</a>
 </nav>
         
       
