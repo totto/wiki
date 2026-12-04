@@ -178,8 +178,9 @@ Some posts form a natural sequence and are best read in order. Each series below
         6. Agentic Engineering Teams on Sunstone Atlas: What They Are Made Of
         7. Prose, a Line of Dashes, Then JSON: How Agents and Humans Talk on Sunstone Atlas
         8. What If Your Organisation Remembered? People, Agents and the Conversations That Compound
+        9. Can You Trust What an AI Team Hands You? Here Is the Record, and a Way to Check It
 
-    **8 posts &nbsp;·&nbsp; August – October 2026**
+    **9 posts &nbsp;·&nbsp; August – December 2026**
 
     [:octicons-arrow-right-24: Start reading](/blog/2026/08/24/trust-is-earned-not-asserted-introducing-sunstone-atlas/)
 
