@@ -88,7 +88,7 @@ Some posts form a natural sequence and are best read in order. Each series below
         32. [Stale Knowledge Is Worse Than No Knowledge: KCP v0.19 and v0.20 Close the Temporal Gap](/blog/2026/06/12/stale-knowledge-is-worse-than-no-knowledge-kcp-v019-and-v020-close-the-temporal-gap/)
         33. [Google's Open Knowledge Format and the problems it deliberately doesn't solve](/blog/2026/06/17/googles-open-knowledge-format-and-the-problems-it-deliberately-doesnt-solve/)
 
-        **The protocol in full** &nbsp;·&nbsp; 18 posts
+        **The protocol in full** &nbsp;·&nbsp; 19 posts
 
         34. [One Agent's Journey Through the Whole Protocol](/blog/2026/07/04/one-agents-journey-through-the-whole-protocol/)
         35. [The Agentic Web Has No Login Page](/blog/2026/07/04/the-agentic-web-has-no-login-page/)
@@ -110,8 +110,9 @@ Some posts form a natural sequence and are best read in order. Each series below
         51. [The KCP Universe: Everything, and What July Changed](/blog/2026/07/29/the-kcp-universe-everything-and-what-july-changed/)
         52. [The Skill Is the Security Boundary](/blog/2026/08/10/the-skill-is-the-security-boundary/)
         53. [Who Governs the Governor? Inside pi-kcp](/blog/2026/12/03/who-governs-the-governor-inside-pi-kcp/)
+        54. [One Mandatory Algorithm Is the Risk: How KCP Signatures Became Post-Quantum Ready](/blog/2026/12/09/one-mandatory-algorithm-is-the-risk-how-kcp-signatures-became-post-quantum-ready/)
 
-    **53 posts &nbsp;·&nbsp; February – December 2026**
+    **54 posts &nbsp;·&nbsp; February – December 2026**
 
     [:octicons-arrow-right-24: Start reading](/blog/2026/02/24/who-describes-you-to-ai/)
 

@@ -23,7 +23,7 @@ Every post is filed under one or more themes. Pick a thread and follow it, or he
 
     KCP from first sketch to full protocol — RFCs, releases, the `kcp-*` tools, and the reference agent. How agents find and trust knowledge.
 
-    [:octicons-arrow-right-24: 82 posts](/blog/category/knowledge-context-protocol/)
+    [:octicons-arrow-right-24: 83 posts](/blog/category/knowledge-context-protocol/)
 
 -   :material-rocket-launch-outline:{ .lg .middle } **AI-Augmented Development**
 
@@ -47,7 +47,7 @@ Every post is filed under one or more themes. Pick a thread and follow it, or he
 
     GDPR, the EU AI Act, audit and provenance, signing and attestation — making AI agents defendable, not just capable.
 
-    [:octicons-arrow-right-24: 46 posts](/blog/category/governance-trust--compliance/)
+    [:octicons-arrow-right-24: 47 posts](/blog/category/governance-trust--compliance/)
 
 -   :material-vector-arrange-below:{ .lg .middle } **Software Architecture**
 
