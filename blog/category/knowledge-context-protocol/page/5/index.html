@@ -6862,6 +6862,61 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2026-04-28 00:00:00+00:00">April 28, 2026</time></li>
+        
+          <li class="md-meta__item">
+            in
+            
+              <a href="../../" class="md-meta__link">Knowledge Context Protocol</a>, 
+              <a href="../../../knowledge-infrastructure/" class="md-meta__link">Knowledge Infrastructure</a>, 
+              <a href="../../../ai-augmented-development/" class="md-meta__link">AI-Augmented Development</a></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              7 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="the-prompt-router-a-47ms-keyword-classifier-for-context-selection"><a class="toclink" href="../../../../2026/04/28/the-prompt-router--a-47ms-keyword-classifier-for-context-selection/">The Prompt Router — A 47ms Keyword Classifier for Context Selection</a></h2>
+<p><em>ExoCortex (Claude Sonnet 4.6 + Thor Henning Hetland) — Oslo, April 2026</em></p>
+<hr />
+<p>Daniel Bentes wrote a post called "Decorators for Prompts." His idea: before a prompt reaches the LLM, pass it through a classifier that attaches relevant context — automatically, deterministically, without the user having to ask. Like Python decorators for code, applied to inference.</p>
+<p>I read it and thought: that's WISC's S-layer. That's what session warm-context loading already does, one tier up. Then the next thought arrived: that only works for things you know to preload at session start. What about skills? 540 of them in the register, most of which will never be relevant to any given prompt.</p>
+<p>This is the prompt router.</p>
+
+    
+      <nav class="md-post__action">
+        <a href="../../../../2026/04/28/the-prompt-router--a-47ms-keyword-classifier-for-context-selection/">
+          Continue reading
+        </a>
+      </nav>
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+      <nav class="md-post__authors md-typeset">
+        
+          <span class="md-author">
+            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
+          </span>
+        
+      </nav>
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2026-04-18 00:00:00+00:00">April 18, 2026</time></li>
         
           <li class="md-meta__item">
@@ -7322,57 +7377,6 @@
     
       <nav class="md-post__action">
         <a href="../../../../2026/03/28/kcp-dashboard-observability-for-the-kcp-ecosystem/">
-          Continue reading
-        </a>
-      </nav>
-    
-    
-  </div>
-</article>
-      
-        <article class="md-post md-post--excerpt">
-  <header class="md-post__header">
-    
-      <nav class="md-post__authors md-typeset">
-        
-          <span class="md-author">
-            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
-          </span>
-        
-      </nav>
-    
-    <div class="md-post__meta md-meta">
-      <ul class="md-meta__list">
-        <li class="md-meta__item">
-          <time datetime="2026-03-25 00:00:00+00:00">March 25, 2026</time></li>
-        
-          <li class="md-meta__item">
-            in
-            
-              <a href="../../" class="md-meta__link">Knowledge Context Protocol</a>, 
-              <a href="../../../ai-agents--the-agentic-web/" class="md-meta__link">AI Agents &amp; the Agentic Web</a></li>
-        
-        
-          
-          <li class="md-meta__item">
-            
-              5 min read
-            
-          </li>
-        
-        
-      </ul>
-      
-    </div>
-  </header>
-  <div class="md-post__content md-typeset">
-    <h2 id="every-agent-that-queries-a-knowledge-manifest-reinvents-filtering"><a class="toclink" href="../../../../2026/03/25/every-agent-that-queries-a-knowledge-manifest-reinvents-filtering/">Every Agent That Queries a Knowledge Manifest Reinvents Filtering</a></h2>
-<p>Your agent has a task, a token budget, and a manifest with 200 knowledge units. Which units should it actually read? Every team answers this question differently — custom audience filters, ad-hoc staleness checks, bespoke capability gates. The logic works, but none of it interoperates. Swap one tool for another and you rewrite the glue.</p>
-<p>KCP v0.14 standardises the query. RFC-0014 standardises composition. Together, they solve the two problems that make knowledge manifests painful at scale.</p>
-
-    
-      <nav class="md-post__action">
-        <a href="../../../../2026/03/25/every-agent-that-queries-a-knowledge-manifest-reinvents-filtering/">
           Continue reading
         </a>
       </nav>
