@@ -7105,8 +7105,7 @@ running. Governance is maintenance. If nobody owns the upkeep, the controls
 quietly rot and you are left with a system that <em>looks</em> governed and isn't.</p>
 <p>Here is what operating a Lodestar-style deployment actually costs, week to week.</p>
 <h2 id="the-nightly-drift-scan">The nightly drift scan<a class="headerlink" href="#the-nightly-drift-scan" title="Permanent link">&para;</a></h2>
-<p>Every score in the system carries a temporal pin: <code>{scoredAt, dataAsOf,
-signalDates[], modelVersion, modelHash}</code>. Pins do nothing until you check them.
+<p>Every score in the system carries a temporal pin: <code>{scoredAt, dataAsOf, signalDates[], modelVersion, modelHash}</code>. Pins do nothing until you check them.
 The nightly job walks every live pin, compares it against current state, and
 records the recommendation. See <a href="/topics/defendable-agents/primitives/temporal-pinning/">temporal pinning</a>
 for the pin structure and <a href="/topics/defendable-agents/primitives/drift-detection/">drift detection</a>
