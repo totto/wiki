@@ -6864,6 +6864,67 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2026-12-30 12:00:00+00:00">December 30, 2026</time></li>
+        
+          <li class="md-meta__item">
+            in
+            
+              <a href="../../../category/software-architecture/" class="md-meta__link">Software Architecture</a>, 
+              <a href="../../../category/governance-trust--compliance/" class="md-meta__link">Governance, Trust &amp; Compliance</a></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              33 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="signed-twice-early-post-quantum-support-in-whydah"><a class="toclink" href="../../../2026/12/30/post-quantum-id-tokens-whydah/">Signed Twice: Early Post-Quantum Support in Whydah</a></h2>
+<p><img alt="An open lab notebook with two signatures side by side, one in brown ink and one glowing teal, beside a card reading Signed Twice" src="/assets/images/blog/post-quantum-id-tokens-whydah/signed-twice.webp" />
+<em>One page, two signatures, and both have to check out.</em></p>
+<p><em>Thor Henning Hetland (Totto) &amp; Claude. Drafted by Claude Fable 5.2 from research and scripts that were run against the live server on 30 December 2026. Oslo.</em></p>
+<p>When you sign in to an app through single sign-on, the app receives a small signed note that says who you are. The app believes the note for one reason: nobody else can produce that signature. A large enough quantum computer would end that for the signatures we all use today.</p>
+<p>No such machine exists yet. But <a href="https://github.com/Cantara">Whydah</a>, the open-source Java SSO and identity stack I lead in Cantara, now has <strong>early support for post-quantum sign-in</strong>. It can sign that note with two signatures at once, one of them built for the day the machine arrives. It is opt-in and experimental, and you can fetch a real token and check both signatures yourself in about ten minutes.</p>
+<p>Early support means you get three things today:</p>
+<ul>
+<li><strong>In the server:</strong> Whydah-OAuth2Service 4.0.0 can issue hybrid ID tokens to the applications its operator chooses.</li>
+<li><strong>In your app:</strong> <a href="https://github.com/Cantara/whydah-pqc-verify">verifier libraries</a> for Java and Kotlin, Python, TypeScript, .NET, Swift, and Dart and Flutter.</li>
+<li><strong>To try:</strong> a <a href="https://whydahdev.cantara.no/pqc/">live showcase</a>.</li>
+</ul>
+<p>It does not mean finished. The format is not a standard yet, and this post says where the edges are.</p>
+
+    
+      <nav class="md-post__action">
+        <a href="../../../2026/12/30/post-quantum-id-tokens-whydah/">
+          Continue reading
+        </a>
+      </nav>
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+      <nav class="md-post__authors md-typeset">
+        
+          <span class="md-author">
+            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
+          </span>
+        
+      </nav>
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2026-12-24 05:00:00+00:00">December 24, 2026</time></li>
         
           <li class="md-meta__item">
@@ -7308,58 +7369,6 @@
     
       <nav class="md-post__action">
         <a href="../../../2026/12/17/door-17-the-body-was-already-cold/">
-          Continue reading
-        </a>
-      </nav>
-    
-    
-  </div>
-</article>
-      
-        <article class="md-post md-post--excerpt">
-  <header class="md-post__header">
-    
-      <nav class="md-post__authors md-typeset">
-        
-          <span class="md-author">
-            <img src="https://wiki.totto.org/assets/images/totto-2025.jpg" alt="Thor Henning Hetland">
-          </span>
-        
-      </nav>
-    
-    <div class="md-post__meta md-meta">
-      <ul class="md-meta__list">
-        <li class="md-meta__item">
-          <time datetime="2026-12-16 05:00:00+00:00">December 16, 2026</time></li>
-        
-          <li class="md-meta__item">
-            in
-            
-              <a href="../../../category/the-night-desk/" class="md-meta__link">The Night Desk</a></li>
-        
-        
-          
-          <li class="md-meta__item">
-            
-              6 min read
-            
-          </li>
-        
-        
-      </ul>
-      
-    </div>
-  </header>
-  <div class="md-post__content md-typeset">
-    <h2 id="door-16-the-voice-that-spoke-to-the-cupboard"><a class="toclink" href="../../../2026/12/16/door-16-the-voice-that-spoke-to-the-cupboard/">Door 16: The Voice That Spoke to the Cupboard</a></h2>
-<p><img alt="Illustration for Door 16: The Voice That Spoke to the Cupboard" src="../../../../assets/images/night-desk/door-16.webp" /></p>
-<p><em>A hypnotist story about a prompt injection. CVE-2026-54316.</em></p>
-<p>Kaldhavn, 16 December. Eight candles left.</p>
-<p>The night's case was closed by half past ten, and it was the easiest of the month.</p>
-
-    
-      <nav class="md-post__action">
-        <a href="../../../2026/12/16/door-16-the-voice-that-spoke-to-the-cupboard/">
           Continue reading
         </a>
       </nav>
