@@ -47,7 +47,7 @@ Every post is filed under one or more themes. Pick a thread and follow it, or he
 
     GDPR, the EU AI Act, audit and provenance, signing and attestation — making AI agents defendable, not just capable.
 
-    [:octicons-arrow-right-24: 47 posts](/blog/category/governance-trust--compliance/)
+    [:octicons-arrow-right-24: 48 posts](/blog/category/governance-trust--compliance/)
 
 -   :material-vector-arrange-below:{ .lg .middle } **Software Architecture**
 
@@ -55,7 +55,7 @@ Every post is filed under one or more themes. Pick a thread and follow it, or he
 
     Architecture patterns, temporal data, migrations, and three decades of lessons about what AI changes and what it doesn't.
 
-    [:octicons-arrow-right-24: 27 posts](/blog/category/software-architecture/)
+    [:octicons-arrow-right-24: 28 posts](/blog/category/software-architecture/)
 
 -   :material-cloud-outline:{ .lg .middle } **Cloud Computing**
 
